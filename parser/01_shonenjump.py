@@ -3,91 +3,92 @@ import json
 import os
 import requests
 
-from utils import (get_content, get_soup, create_dir, write_image, save_json)
+from utils import get_content, get_soup, create_dir, load_json, write_image, save_json
 
-BASE_URL = 'https://www.shonenjump.com'
-RENSAI_URL = BASE_URL + '/j/rensai/'
-ARCHIVES_URL = RENSAI_URL + 'archives.html'
-LIST_URL = RENSAI_URL + 'list/'
+BASE_URL = "https://www.shonenjump.com"
+LIST_URL = BASE_URL + "/j/rensai/_list/"
+
 
 def shonenjump():
     # create image directory
-    IMG_DIR = 'img'
+    IMG_DIR = "img"
     create_dir(IMG_DIR)
 
-    rensai_soup = get_soup(get_content(RENSAI_URL))
-    archives_soup = get_soup(get_content(ARCHIVES_URL))
+    ongoing_series = load_json("data/00_ongoing.json")
+    completed_series = load_json("data/00_completed.json")
 
     # store series information: name, abbreviated name and whether it is still ongoing
     all_series = []
 
     # create icon directory
-    ICONS_DIR = os.path.join(IMG_DIR, 'icons')
+    ICONS_DIR = os.path.join(IMG_DIR, "icons")
     create_dir(ICONS_DIR)
-    
-    for soup in [rensai_soup, archives_soup]:
-        # ongoing series?
-        ongoing = True if soup is rensai_soup else False
 
-        section = soup.find('section', class_='serialSeries')
+    def process_series(s, ongoing):
+        # abbreviated name
+        abbr = s["href"].split("/")[-2]
 
-        for li in section.find_all('li'):
-            # series name in japanese
-            name_jp = li.div.text if li.div else li.p.text
-            name_jp = name_jp[1:name_jp.find('』')]
-            
-            link_tag = li.a
+        # download icon
+        img_url = s["src"]
+        file_path = os.path.join(ICONS_DIR, abbr + "." + img_url.split(".")[-1])
+        print(f"Downloading {file_path}...")
+        write_image(img_url, file_path)
 
-            # abbreviated name
-            abbr = link_tag['href'].rsplit('/', 1)[1][:-5]
+        return {
+            "name": s["name"],
+            "abbr": abbr,
+            "ongoing": ongoing,
+            "author": s["author"],
+        }
 
-            # download icon
-            img_src = link_tag.img['src']
-            img_url = BASE_URL + img_src
-            file_path = os.path.join(ICONS_DIR, abbr + '.' + img_src.rsplit('.', 1)[1])
-            print(f'Downloading {file_path}...')
-            write_image(img_url, file_path)
-            
-            # add series
-            series = { 'name': name_jp, 'abbr': abbr, 'ongoing': ongoing }
-            all_series.append(series)
+    for s in ongoing_series:
+        # add series
+        series = process_series(s, True)
+        all_series.append(series)
+
+    for s in completed_series:
+        # add series
+        series = process_series(s, False)
+        all_series.append(series)
 
     # save series information
-    save_json("data.json", all_series)
+    save_json("data/01_data_jp.json", all_series)
 
     for series in all_series:
         # create directory for this series
-        series_dir = os.path.join(IMG_DIR, series['abbr'])
+        series_dir = os.path.join(IMG_DIR, series["abbr"])
         create_dir(series_dir)
-            
-        current_list_url = LIST_URL + series['abbr'] + '.html'
+
+        current_list_url = LIST_URL + series["abbr"] + "/"
 
         while current_list_url:
             list_soup = get_soup(get_content(current_list_url))
-            ul = list_soup.find('ul', class_='comicsList')
-            
+            ul = list_soup.find("ul", class_="grid")
+
             # ignore series that hasn't release any volume yet
             if ul.li is None:
                 break
-            
-            for dl in ul.select('li dl'):
+
+            for li in ul.select("li"):
                 # skip current volume if it isn't released yet
-                if '発売予定' in str(dl.p):
+                if "発売予定" in str(li.p):
                     continue
 
                 # download cover
-                img_src = dl.img['src']
+                img_src = li.img["src"]
                 img_url = BASE_URL + img_src
-                file_path = os.path.join(series_dir, img_src.rsplit('/', 1)[1])
-                print(f'Downloading {file_path}...')
+                file_path = os.path.join(series_dir, img_src.rsplit("/", 1)[1])
+                print(f"Downloading {file_path}...")
                 write_image(img_url, file_path)
 
-            # get url for next list of covers
-            next_list_url_tag = list_soup.find('span', class_='current_page').next_sibling.next_sibling
+            next = list_soup.find("li", class_="_next_")
+            next_list_url_tag = next.a if next else None
+
             if next_list_url_tag is None:
                 break
             else:
-                current_list_url = BASE_URL + next_list_url_tag['href']
+                current_list_url = BASE_URL + next_list_url_tag["href"]
 
-if __name__ == '__main__':
+
+if __name__ == "__main__":
     shonenjump()

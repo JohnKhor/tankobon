@@ -1,0 +1,1325 @@
+[
+  {
+    "name": "One Piece",
+    "abbr": "onepiece",
+    "ongoing": true,
+    "author": "Eiichiro Oda (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Exorcist no Kiyoshi-kun",
+    "abbr": "exorcistkiyoshi",
+    "ongoing": true,
+    "author": "Shouichi Usui (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Shinobigoto",
+    "abbr": "shinobigoto",
+    "ongoing": true,
+    "author": "Ippon Takegushi (Story), Santa Mitarashi (Art) ",
+    "processed": true
+  },
+  {
+    "name": "Animal Signal",
+    "abbr": "animalsignal",
+    "ongoing": true,
+    "author": "Taishi Tsutsui (Art), Robinson Haruhara (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Akane-banashi",
+    "abbr": "akane",
+    "ongoing": true,
+    "author": "Takamasa Moue (Art), Yuuki Suenaga (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Hal Formula",
+    "abbr": "halformula",
+    "ongoing": true,
+    "author": "Kento Terasaka (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Someone Hertz",
+    "abbr": "someone",
+    "ongoing": true,
+    "author": "Ei Yamano (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Madan no Ichi",
+    "abbr": "madannoichi",
+    "ongoing": true,
+    "author": "Osamu Nishi (Story), Shiro Usazaki (Art) ",
+    "processed": true
+  },
+  {
+    "name": "Jan ga Abunai!",
+    "abbr": "jangaabunai",
+    "ongoing": true,
+    "author": "Ryou Nakama (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kagurabachi",
+    "abbr": "kagurabachi",
+    "ongoing": true,
+    "author": "Takeru Hokazono (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Under Doctor",
+    "abbr": "underdoctor",
+    "ongoing": true,
+    "author": "Kyou Tanimoto (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Nue no Onmyouji",
+    "abbr": "nueno",
+    "ongoing": true,
+    "author": "Kouta Kawae (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ginza Uradoori Kouban no Hizuki-san",
+    "abbr": "hizukisan",
+    "ongoing": true,
+    "author": "Hitsuji Gondaira (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Tonari no Tennis-bu no Kimi to.",
+    "abbr": "tonarinotenisubu",
+    "ongoing": true,
+    "author": "Shinobu Kasaya (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "2-nen B-gumi Yuusha Destroyers",
+    "abbr": "bravedestroyers",
+    "ongoing": true,
+    "author": "Hideaki Sorachi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Roku no Okashi na Ie",
+    "abbr": "roku",
+    "ongoing": true,
+    "author": "Atsushi Nakamura (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ura no Report",
+    "abbr": "uranoreport",
+    "ongoing": true,
+    "author": "Shun Numa (Story), Yuushin Kuroki (Art) ",
+    "processed": true
+  },
+  {
+    "name": "Graykeith no Makaigoyakuroku",
+    "abbr": "glaykeith",
+    "ongoing": true,
+    "author": "Natsuki Hokami (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ruri Dragon",
+    "abbr": "ruri",
+    "ongoing": true,
+    "author": "Masaoki Shindou (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Boku to Roboko",
+    "abbr": "roboko",
+    "ongoing": true,
+    "author": "Shuuhei Miyazaki (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Hunter x Hunter",
+    "abbr": "hunter",
+    "ongoing": false,
+    "author": "Yoshihiro Togashi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Cannon Master",
+    "abbr": "cannonmaster",
+    "ongoing": false,
+    "author": "Reiya Machida (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Sakamoto Days",
+    "abbr": "sakamoto",
+    "ongoing": false,
+    "author": "Yuuto Suzuki (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Witch Watch",
+    "abbr": "witch",
+    "ongoing": false,
+    "author": "Kenta Shinohara (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Natsu to Mushikago",
+    "abbr": "natsutomushikago",
+    "ongoing": false,
+    "author": "Masayoshi Satoshou (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kaigeki no Kinato",
+    "abbr": "kaigekinokinato",
+    "ongoing": false,
+    "author": "Kento Amemiya (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ao no Hako",
+    "abbr": "aonohako",
+    "ongoing": false,
+    "author": "Kouji Miura (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Himaten!",
+    "abbr": "himaten",
+    "ongoing": false,
+    "author": "Genki Ono (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Alien Headbutt",
+    "abbr": "alienheadbutt",
+    "ongoing": false,
+    "author": "Akira Inui (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Black Clover",
+    "abbr": "bclover",
+    "ongoing": false,
+    "author": "Yuuki Tabata (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "JK Yuusha to Inkyo Maou",
+    "abbr": "jkyushainkyomao",
+    "ongoing": false,
+    "author": "Matsuri Hatsubina (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Tonari no Osoegawa",
+    "abbr": "osoegawa",
+    "ongoing": false,
+    "author": "Hideaki Nabe (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Gonron Egg",
+    "abbr": "gonronegg",
+    "ongoing": false,
+    "author": "Shuuhei Tanizaki (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Jujutsu Kaisen",
+    "abbr": "jujutsu-modulo",
+    "ongoing": false,
+    "author": "Gege Akutami (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Nige Jouzu no Wakagimi",
+    "abbr": "nigejozu",
+    "ongoing": false,
+    "author": "Yuusei Matsui (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Harukaze Mound",
+    "abbr": "harukazemound",
+    "ongoing": false,
+    "author": "Kento Matsuura (Art), Tougo Gotou (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Tomoshibi no Otr",
+    "abbr": "tomoshibinootel",
+    "ongoing": false,
+    "author": "Yuuki Kawaguchi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ping Pong",
+    "abbr": "pingpong",
+    "ongoing": false,
+    "author": "Yoshiharu Kataoka (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ekiden Bros",
+    "abbr": "ekidenbros",
+    "ongoing": false,
+    "author": "Daiki Nono (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kaedegami",
+    "abbr": "kaedegami",
+    "ongoing": false,
+    "author": "Jun Harukawa (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Nice Prison",
+    "abbr": "niceprison",
+    "ongoing": false,
+    "author": "Tatsuya Suganuma (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kill Ao",
+    "abbr": "killblue",
+    "ongoing": false,
+    "author": "Tadatoshi Fujimaki (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "B no Seisen",
+    "abbr": "bnoseisen",
+    "ongoing": false,
+    "author": "Morihiro Hayashi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Embers",
+    "abbr": "embers",
+    "ongoing": false,
+    "author": "Soutarou Nishii (Art), Kei Kurumazaki (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Syd Craft no Saishuu Suiri",
+    "abbr": "sydcraft",
+    "ongoing": false,
+    "author": "Taishi Tsutsui (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Choujun! Choujou-senpai",
+    "abbr": "chojo",
+    "ongoing": false,
+    "author": "Shun Numa (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Negai no Astro",
+    "abbr": "astro",
+    "ongoing": false,
+    "author": "Ken Wakui (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Hakutaku",
+    "abbr": "hakutaku",
+    "ongoing": false,
+    "author": "Kouki Ishikawa (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Undead Unluck",
+    "abbr": "undead",
+    "ongoing": false,
+    "author": "Yoshifumi Tozuka (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Yozakura-san Chi no Daisakusen",
+    "abbr": "yozakura",
+    "ongoing": false,
+    "author": "Hitsuji Gondaira (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Youkai Buster Murakami",
+    "abbr": "youkaibuster",
+    "ongoing": false,
+    "author": "Daiki Ihara (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Jujutsu Kaisen",
+    "abbr": "jujutsu",
+    "ongoing": false,
+    "author": "Gege Akutami (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Psych Biyori",
+    "abbr": "saikurubiyori",
+    "ongoing": false,
+    "author": "Omusuke Kobayashi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kyokutou Necromance",
+    "abbr": "necromance",
+    "ongoing": false,
+    "author": "Fusai Naba (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Boku no Hero Academia",
+    "abbr": "myhero",
+    "ongoing": false,
+    "author": "Kouhei Horikoshi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Dear Anemone",
+    "abbr": "anemone",
+    "ongoing": false,
+    "author": "Rin Matsui (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Green Green Greens",
+    "abbr": "greengreengreens",
+    "ongoing": false,
+    "author": "Kento Terasaka (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ruirui Senki",
+    "abbr": "ruiruisenki",
+    "ongoing": false,
+    "author": "Kento Amemiya (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Two on Ice",
+    "abbr": "twoonice",
+    "ongoing": false,
+    "author": "Elck Itsumo (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Mama Yuuyuu",
+    "abbr": "mamayuyu",
+    "ongoing": false,
+    "author": "Yoshihiko Hayashi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Asumi Kakeru",
+    "abbr": "asumi",
+    "ongoing": false,
+    "author": "Kawada (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Angou Gakuen no Iroha",
+    "abbr": "angou",
+    "ongoing": false,
+    "author": "ISIN NISIO (Story), Yuuji Iwasaki (Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ice-Head Gill",
+    "abbr": "icehead",
+    "ongoing": false,
+    "author": "Ikuo Hachiya (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ichinose-ke no Taizai",
+    "abbr": "ichinoseke",
+    "ongoing": false,
+    "author": "Taizan 5 (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Do Retry",
+    "abbr": "doritorai",
+    "ongoing": false,
+    "author": "Jun Kirarazaka (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Tenmaku Cinema",
+    "abbr": "tenmakukinema",
+    "ongoing": false,
+    "author": "Shun Saeki (Art), Yuuto Tsukuda (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Jinzou Ningen 100",
+    "abbr": "jinzou",
+    "ongoing": false,
+    "author": "Daisuke Enoshima (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Mashle",
+    "abbr": "mashle",
+    "ongoing": false,
+    "author": "Hajime Koumoto (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ichigooki! Soujuuchuu",
+    "abbr": "ichigoki",
+    "ongoing": false,
+    "author": "Seiji Hayashi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ginka to Gl\u00fcna",
+    "abbr": "ginka",
+    "ongoing": false,
+    "author": "Shinpei Watanabe (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Dai Tokyo Oniyomeden",
+    "abbr": "oniyomeden",
+    "ongoing": false,
+    "author": "Tadaichi Nakama (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "PPPPPP",
+    "abbr": "pppppp",
+    "ongoing": false,
+    "author": "Mapollo 3-gou (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Koukousei Kazoku",
+    "abbr": "koukousei",
+    "ongoing": false,
+    "author": "Ryou Nakama (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Aliens Area",
+    "abbr": "aliensarea",
+    "ongoing": false,
+    "author": "Fusai Naba (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Sugoi Smartphone",
+    "abbr": "sugoi",
+    "ongoing": false,
+    "author": "Hiroki Tomisawa (Story), Kentarou Hidano (Art) ",
+    "processed": true
+  },
+  {
+    "name": "Chikyuu no Ko",
+    "abbr": "chikyu",
+    "ongoing": false,
+    "author": "Hideo Shinkai (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Dorondororon",
+    "abbr": "doron",
+    "ongoing": false,
+    "author": "Gen Oosuga (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Mamore! Shugomaru",
+    "abbr": "shugomaru",
+    "ongoing": false,
+    "author": "Daiki Ihara (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ayashimon",
+    "abbr": "ayashimon",
+    "ongoing": false,
+    "author": "Yuuji Kaku (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ayakashi Triangle",
+    "abbr": "ayakashi",
+    "ongoing": false,
+    "author": "Kentarou Yabuki (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Dr. Stone",
+    "abbr": "drstone",
+    "ongoing": false,
+    "author": "Riichiro Inagaki (Story), Boichi (Art) ",
+    "processed": true
+  },
+  {
+    "name": "Hakaishin Magu-chan",
+    "abbr": "maguchan",
+    "ongoing": false,
+    "author": "Kei Kamiki (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "\u8d85\u80fd\u529b\u8005\u3044\u306e\u3046\u3055\u3093\u3002",
+    "abbr": "inousan",
+    "ongoing": false,
+    "author": "\u4e45\u4e0b \u7ffc\uff5c\u96fb\u5b50\u7248\u5c11\u5e74\u30b8\u30e3\u30f3\u30d7\u9650\u5b9a\u9023\u8f09",
+    "processed": true
+  },
+  {
+    "name": "Neru: Bugei Dogyou",
+    "abbr": "neru-bugei",
+    "ongoing": false,
+    "author": "Minya Hiraga (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Red Hood",
+    "abbr": "redhood",
+    "ongoing": false,
+    "author": "Yuuki Kawaguchi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ame no Furu",
+    "abbr": "amenofuru",
+    "ongoing": false,
+    "author": "Ippon Takegushi (Story), Santa Mitarashi (Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kowloons' Ball Parade",
+    "abbr": "kbp",
+    "ongoing": false,
+    "author": "Ashibi Fukui (Art), Mikiyasu Kamada (Story) ",
+    "processed": true
+  },
+  {
+    "name": "i tell c",
+    "abbr": "itellc",
+    "ongoing": false,
+    "author": "Kazusa Inaoka (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Shakunetsu no Nirai Kanai",
+    "abbr": "niraikanai",
+    "ongoing": false,
+    "author": "Ryuuhei Tamura (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Build King",
+    "abbr": "build",
+    "ongoing": false,
+    "author": "Mitsutoshi Shimabukuro (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Honomieru Shounen",
+    "abbr": "honomieru",
+    "ongoing": false,
+    "author": "Kento Matsuura (Art), Tougo Gotou (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Bokura no Ketsumei",
+    "abbr": "ketsumei",
+    "ongoing": false,
+    "author": "Kazu Kakazu (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Shinrin Ouja Moriking",
+    "abbr": "moriking",
+    "ongoing": false,
+    "author": "Tomohiro Hasegawa (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Agravity Boys",
+    "abbr": "agravity",
+    "ongoing": false,
+    "author": "Atsushi Nakamura (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Bokutachi wa Benkyou ga Dekinai",
+    "abbr": "bokuben",
+    "ongoing": false,
+    "author": "Taishi Tsutsui (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Chainsaw Man",
+    "abbr": "chainsaw",
+    "ongoing": false,
+    "author": "Tatsuki Fujimoto (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "\u9b3c\u6ec5\u306e\u5203 \u7149\u7344\u674f\u5bff\u90ce \u5916\u4f1d",
+    "abbr": "kimetsu_rengoku",
+    "ongoing": false,
+    "author": "\u5e73\u91ce\u7a1c\u4e8c\u3000\u539f\u4f5c\u300c\u9b3c\u6ec5\u306e\u5203\u300d(\u543e\u5ce0\u547c\u4e16\u6674)\u3088\u308a",
+    "processed": true
+  },
+  {
+    "name": "Neru: Bugei Dogyou",
+    "abbr": "neru",
+    "ongoing": false,
+    "author": "Minya Hiraga (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Burn the Witch",
+    "abbr": "btw",
+    "ongoing": false,
+    "author": "Tite Kubo (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Bunkiten",
+    "abbr": "bunkiten",
+    "ongoing": false,
+    "author": "Kazusa Inaoka (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Time Paradox Ghostwriter",
+    "abbr": "ghostwriter",
+    "ongoing": false,
+    "author": "Tsunehiro Date (Art), Kenji Ichima (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Bone Collection",
+    "abbr": "bonecollection",
+    "ongoing": false,
+    "author": "Jun Kirarazaka (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Mitama Security",
+    "abbr": "mitama",
+    "ongoing": false,
+    "author": "Tsurun Hatomune (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Haikyuu!!",
+    "abbr": "haikyu",
+    "ongoing": false,
+    "author": "Haruichi Furudate (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Majo no Moribito",
+    "abbr": "moribito",
+    "ongoing": false,
+    "author": "Asahi Sakano (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Yakusoku no Neverland",
+    "abbr": "neverland",
+    "ongoing": false,
+    "author": "Posuka Demizu (Art), Kaiu Shirai (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Yuragi-sou no Yuuna-san",
+    "abbr": "yuragisou",
+    "ongoing": false,
+    "author": "Tadahiro Miura (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kimetsu no Yaiba",
+    "abbr": "kimetsu",
+    "ongoing": false,
+    "author": "Koyoharu Gotouge (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Zipman!!",
+    "abbr": "zipman",
+    "ongoing": false,
+    "author": "Yuusaku Shibata (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Dr. Stone Reboot: Byakuya",
+    "abbr": "drstone-re",
+    "ongoing": false,
+    "author": "Riichiro Inagaki (Story), Boichi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Samurai 8: Hachimaru Den",
+    "abbr": "samurai8",
+    "ongoing": false,
+    "author": "Masashi Kishimoto (Story), Akira Ookubo (Art) ",
+    "processed": true
+  },
+  {
+    "name": "Tokyo Shinobi Squad",
+    "abbr": "tss",
+    "ongoing": false,
+    "author": "Kento Matsuura (Art), Yuuki Tanaka (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Beast Children",
+    "abbr": "beastchildren",
+    "ongoing": false,
+    "author": "Kento Terasaka (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Futari no Taisei",
+    "abbr": "taisei",
+    "ongoing": false,
+    "author": "Kentarou Fukuda (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kamio Yui wa Kami wo Yui",
+    "abbr": "kamioyui",
+    "ongoing": false,
+    "author": "Hiroshi Shiibashi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Saigo no Saiyuuki",
+    "abbr": "saiyuuki",
+    "ongoing": false,
+    "author": "Daijirou Nonoue (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Hinomaruzumou",
+    "abbr": "hinomaru",
+    "ongoing": false,
+    "author": "Kawada (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Shokugeki no Souma",
+    "abbr": "soma",
+    "ongoing": false,
+    "author": "Shun Saeki (Art), Yuuto Tsukuda (Story), Yuki Morisaki (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Boruto: Naruto Next Generations",
+    "abbr": "boruto",
+    "ongoing": false,
+    "author": "Masashi Kishimoto (Story), Mikio Ikemoto (Art), Ukyou Kodachi (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Shishunki Renaissance! David-kun",
+    "abbr": "david",
+    "ongoing": false,
+    "author": "Yuushin Kuroki (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Jimoto ga Japan",
+    "abbr": "jimoto",
+    "ongoing": false,
+    "author": "Seiji Hayashi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Gokutei Higuma",
+    "abbr": "higuma",
+    "ongoing": false,
+    "author": "Natsuki Hokami (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ne0;lation",
+    "abbr": "ne0lation",
+    "ongoing": false,
+    "author": "Mizuki Yoda (Art), Tomohide Hirao (Story) ",
+    "processed": true
+  },
+  {
+    "name": "World Trigger",
+    "abbr": "world",
+    "ongoing": false,
+    "author": "Daisuke Ashihara (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Mangaka-san to Assistant-san to",
+    "abbr": "comiq",
+    "ongoing": false,
+    "author": "Hiroyuki (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Alice to Taiyou",
+    "abbr": "alice",
+    "ongoing": false,
+    "author": "Takahide Totsuno (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Sougou Jikan Jigyougaisha Daihyou Torishimariyaku Shachou Senzoku Hisho Tanaka Seiji",
+    "abbr": "tanakaseiji",
+    "ongoing": false,
+    "author": "Keiji Amatsuka (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Gintama",
+    "abbr": "gintama",
+    "ongoing": false,
+    "author": "Hideaki Sorachi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kimi wo Shinryaku Seyo!",
+    "abbr": "shinryaku",
+    "ongoing": false,
+    "author": "Kazusa Inaoka (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Momiji no Kisetsu",
+    "abbr": "momiji",
+    "ongoing": false,
+    "author": "Masayoshi Satoshou (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Noah's Notes",
+    "abbr": "noahs",
+    "ongoing": false,
+    "author": "Haruto Ikezawa (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ziga",
+    "abbr": "ziga",
+    "ongoing": false,
+    "author": "Riku Sanjou (Story), Kentarou Hidano (Art) ",
+    "processed": true
+  },
+  {
+    "name": "Robot x Laserbeam",
+    "abbr": "robolb",
+    "ongoing": false,
+    "author": "Tadatoshi Fujimaki (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Tomatoypoo no Lycopene",
+    "abbr": "lycopene",
+    "ongoing": false,
+    "author": "Kouji Ooishi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Bozebeats",
+    "abbr": "bozebeats",
+    "ongoing": false,
+    "author": "Ryouji Hirano (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Spring Weapon Number One",
+    "abbr": "numberone",
+    "ongoing": false,
+    "author": "Tomohiro Hasegawa (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Saiki Kusuo no \u03a8-nan",
+    "abbr": "saiki",
+    "ongoing": false,
+    "author": "Shuuichi Asou (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Golem Hearts",
+    "abbr": "golemhearts",
+    "ongoing": false,
+    "author": "Gen Oosuga (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Full Drive",
+    "abbr": "fulldrive",
+    "ongoing": false,
+    "author": "Genki Ono (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Cross Account",
+    "abbr": "cross-account",
+    "ongoing": false,
+    "author": "Tsunehiro Date (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Shuudan!",
+    "abbr": "shudan",
+    "ongoing": false,
+    "author": "Takuma Yokota (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Harapeko no Marie",
+    "abbr": "marie",
+    "ongoing": false,
+    "author": "Ryuuhei Tamura (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Poro no Ryuugakuki",
+    "abbr": "poro",
+    "ongoing": false,
+    "author": "Hitsuji Gondaira (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "U19",
+    "abbr": "u19",
+    "ongoing": false,
+    "author": "Yuuji Kimura (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ole Golazo",
+    "abbr": "oregorasso",
+    "ongoing": false,
+    "author": "Takamasa Moue (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Demon's Plan",
+    "abbr": "demonsplan",
+    "ongoing": false,
+    "author": "Yoshimichi Okamoto (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ibitsu no Amalgam",
+    "abbr": "ibitsunoamalgam",
+    "ongoing": false,
+    "author": "Ryou Ishiyama (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Red Sprite",
+    "abbr": "redsprite",
+    "ongoing": false,
+    "author": "Tomohiro Yagi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Love Rush!",
+    "abbr": "loverush",
+    "ongoing": false,
+    "author": "Ryouhei Yamamoto (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Takuan to Batsu no Nichijou Enmachou",
+    "abbr": "takuan",
+    "ongoing": false,
+    "author": "Kentarou Itani (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Buddy Strike",
+    "abbr": "buddy-strike",
+    "ongoing": false,
+    "author": "KAITO (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Samon-kun wa Summoner",
+    "abbr": "summoner",
+    "ongoing": false,
+    "author": "Shun Numa (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Mononofu",
+    "abbr": "mononofu",
+    "ongoing": false,
+    "author": "Haruto Ikezawa (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Best Blue",
+    "abbr": "bestblue",
+    "ongoing": false,
+    "author": "Masahiro Hirakata (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Devily-man",
+    "abbr": "devilyman",
+    "ongoing": false,
+    "author": "Kentarou Fukuda (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Lady Justice",
+    "abbr": "lady-justice",
+    "ongoing": false,
+    "author": "Ken Ogino (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Sesuji wo Pin! to: Shikakou Kyougi Dance-bu e Youkoso",
+    "abbr": "sesuji",
+    "ongoing": false,
+    "author": "Takuma Yokota (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Naruto Gaiden: Nanadaime Hokage to Akairo no Hanatsuzuki",
+    "abbr": "naruto-gaiden",
+    "ongoing": false,
+    "author": "Masashi Kishimoto (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ultra Battle Satellite",
+    "abbr": "ubs",
+    "ongoing": false,
+    "author": "Yuusuke Utsumi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kaizou Ningen Roggy",
+    "abbr": "roggy",
+    "ongoing": false,
+    "author": "Yuu Miki (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kagamigami",
+    "abbr": "kagami",
+    "ongoing": false,
+    "author": "Toshiaki Iwashiro (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Gakkyuu Houtei",
+    "abbr": "gakkyu",
+    "ongoing": false,
+    "author": "Takeshi Obata (Art), Nobuaki Enoki (Story) ",
+    "processed": true
+  },
+  {
+    "name": "E\u2192Robot",
+    "abbr": "erobot",
+    "ongoing": false,
+    "author": "Ryouhei Yamamoto (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Takujou no Ageha",
+    "abbr": "ageha",
+    "ongoing": false,
+    "author": "Itsuki Furuya (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Sporting Salt: Shioya no Kaibougaku",
+    "abbr": "salt",
+    "ongoing": false,
+    "author": "Yuuto Kubota (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Hi-Fi Cluster",
+    "abbr": "hifi",
+    "ongoing": false,
+    "author": "Ippei Gotou (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Judos",
+    "abbr": "judos",
+    "ongoing": false,
+    "author": "Shinsuke Kondou (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Yoakemono",
+    "abbr": "yoakemono",
+    "ongoing": false,
+    "author": "Yuusaku Shibata (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Mitsukubi Condor",
+    "abbr": "condor",
+    "ongoing": false,
+    "author": "Ryou Ishiyama (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Tokyo Wonder Boys",
+    "abbr": "twb",
+    "ongoing": false,
+    "author": "Tsunehiro Date (Art), Kento Shimoyama (Story) ",
+    "processed": true
+  },
+  {
+    "name": "Stealth Symphony",
+    "abbr": "stealth",
+    "ongoing": false,
+    "author": "Ryohgo Narita (Story), Youichi Amano (Art) ",
+    "processed": true
+  },
+  {
+    "name": "iShoujo",
+    "abbr": "ishojo",
+    "ongoing": false,
+    "author": "Toshinori Takayama (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Illegal Rare",
+    "abbr": "illegal",
+    "ongoing": false,
+    "author": "Hiroshi Shiibashi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Iron Knight",
+    "abbr": "ironknight",
+    "ongoing": false,
+    "author": "Tomohiro Yagi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Isobe Isobee Monogatari: Ukiyo wa Tsurai yo",
+    "abbr": "isobee",
+    "ongoing": false,
+    "author": "Ryou Nakama (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Koi no Cupid: Yakenohara Jin",
+    "abbr": "yakenohara",
+    "ongoing": false,
+    "author": "Tomohiro Hasegawa (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Hachi: Tokyo 23-ku",
+    "abbr": "hachi",
+    "ongoing": false,
+    "author": "Yoshiyuki Nishi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Hime-dol!!",
+    "abbr": "himedol",
+    "ongoing": false,
+    "author": "Kazurou Kyou (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kurokuroku",
+    "abbr": "kurokuro",
+    "ongoing": false,
+    "author": "Atsushi Nakamura (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ginga Patrol Jaco",
+    "abbr": "jaco",
+    "ongoing": false,
+    "author": "Akira Toriyama (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Soul Catcher(S)",
+    "abbr": "soul",
+    "ongoing": false,
+    "author": "Hideo Shinkai (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Ansatsu Kyoushitsu",
+    "abbr": "ansatsu",
+    "ongoing": false,
+    "author": "Yuusei Matsui (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Nisekoi",
+    "abbr": "nisekoi",
+    "ongoing": false,
+    "author": "Naoshi Komi (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Beelzebub",
+    "abbr": "beelze",
+    "ongoing": false,
+    "author": "Ryuuhei Tamura (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Toriko",
+    "abbr": "toriko",
+    "ongoing": false,
+    "author": "Mitsutoshi Shimabukuro (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
+    "abbr": "kochi",
+    "ongoing": false,
+    "author": "Osamu Akimoto (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Kuroko no Basket",
+    "abbr": "kuroko",
+    "ongoing": false,
+    "author": "Tadatoshi Fujimaki (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Bleach",
+    "abbr": "bleach",
+    "ongoing": false,
+    "author": "Tite Kubo (Story & Art) ",
+    "processed": true
+  },
+  {
+    "name": "Naruto",
+    "abbr": "naruto",
+    "ongoing": false,
+    "author": "Masashi Kishimoto (Story & Art) ",
+    "processed": true
+  }
+]
