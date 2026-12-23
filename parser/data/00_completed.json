@@ -1,0 +1,1016 @@
+[
+  {
+    "name": "HUNTER×HUNTER",
+    "author": "冨樫義博",
+    "src": "https://www.shonenjump.com/j/assets/images/rensai/main_hunter.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/hunter/"
+  },
+  {
+    "name": "カノンマスター",
+    "author": "町田麗弥",
+    "src": "https://www.shonenjump.com/j/assets/images/rensai/main_cannonmaster.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/cannonmaster/"
+  },
+  {
+    "name": "SAKAMOTO DAYS",
+    "author": "鈴木祐斗",
+    "src": "https://www.shonenjump.com/j/assets/images/rensai/main_sakamoto.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/sakamoto/"
+  },
+  {
+    "name": "ウィッチウォッチ",
+    "author": "篠原健太",
+    "src": "https://www.shonenjump.com/j/assets/images/rensai/main_witch.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/witch/"
+  },
+  {
+    "name": "夏と蛍籠",
+    "author": "里庄マサヨシ",
+    "src": "https://www.shonenjump.com/j/assets/images/rensai/main_natsutomushikago.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/natsutomushikago/"
+  },
+  {
+    "name": "回撃のキナト",
+    "author": "雨宮ケント",
+    "src": "https://www.shonenjump.com/j/assets/images/rensai/main_kaigekinokinato.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/kaigekinokinato/"
+  },
+  {
+    "name": "アオのハコ",
+    "author": "三浦 糀",
+    "src": "https://www.shonenjump.com/j/assets/images/rensai/main_aonohako.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/aonohako/"
+  },
+  {
+    "name": "ひまてん！",
+    "author": "小野玄暉",
+    "src": "https://www.shonenjump.com/j/assets/images/rensai/main_himaten.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/himaten/"
+  },
+  {
+    "name": "エイリアンヘッドバット",
+    "author": "犬居 彰",
+    "src": "https://www.shonenjump.com/j/assets/images/rensai/main_alienheadbutt.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/alienheadbutt/"
+  },
+  {
+    "name": "ブラッククローバー",
+    "author": "田畠裕基",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_bclover.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/bclover/"
+  },
+  {
+    "name": "JK勇者と隠居魔王",
+    "author": "初雛まつり",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_jkyushainkyomao.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/jkyushainkyomao/"
+  },
+  {
+    "name": "隣の小副川",
+    "author": "鍋ヒデアキ",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_osoegawa.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/osoegawa/"
+  },
+  {
+    "name": "ゴンロン・エッグ",
+    "author": "谷崎修平",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_gonronegg.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/gonronegg/"
+  },
+  {
+    "name": "呪術廻戦≡",
+    "author": "芥見下々・岩崎優次",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_jujutsu-modulo.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/jujutsu-modulo/"
+  },
+  {
+    "name": "逃げ上手の若君",
+    "author": "松井優征",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_nigejozu.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/nigejozu/"
+  },
+  {
+    "name": "ハルカゼマウンド",
+    "author": "後藤冬吾・松浦健人",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_harukazemound.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/harukazemound/"
+  },
+  {
+    "name": "灯火のオテル",
+    "author": "川口勇貴",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_tomoshibinootel.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/tomoshibinootel/"
+  },
+  {
+    "name": "ピングポング",
+    "author": "片岡誉晴",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_pingpong.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/pingpong/"
+  },
+  {
+    "name": "エキデンブロス",
+    "author": "野乃大生",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ekidenbros.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ekidenbros/"
+  },
+  {
+    "name": "カエデガミ",
+    "author": "遥川 潤",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_kaedegami.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/kaedegami/"
+  },
+  {
+    "name": "NICE PRISON",
+    "author": "すがぬまたつや",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_niceprison.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/niceprison/"
+  },
+  {
+    "name": "キルアオ",
+    "author": "藤巻忠俊",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_killblue.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/killblue/"
+  },
+  {
+    "name": "Bの星線",
+    "author": "林 守大",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_bnoseisen.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/bnoseisen/"
+  },
+  {
+    "name": "エンバーズ",
+    "author": "原作：車裂圭 作画：西井聡太郎",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_embers.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/embers/"
+  },
+  {
+    "name": "シド・クラフトの最終推理",
+    "author": "筒井大志",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_sydcraft.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/sydcraft/"
+  },
+  {
+    "name": "超巡！超条先輩",
+    "author": "沼駿",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_chojo.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/chojo/"
+  },
+  {
+    "name": "願いのアストロ",
+    "author": "和久井健",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_astro.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/astro/"
+  },
+  {
+    "name": "白卓 HAKUTAKU",
+    "author": "石川光貴",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_hakutaku.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/hakutaku/"
+  },
+  {
+    "name": "アンデッドアンラック",
+    "author": "戸塚慶文",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_undead.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/undead/"
+  },
+  {
+    "name": "夜桜さんちの大作戦",
+    "author": "権平ひつじ",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_yozakura.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/yozakura/"
+  },
+  {
+    "name": "妖怪バスター村上",
+    "author": "伊原大貴",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_youkaibuster.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/youkaibuster/"
+  },
+  {
+    "name": "呪術廻戦",
+    "author": "芥見下々",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_jujutsu.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/jujutsu/"
+  },
+  {
+    "name": "さいくるびより",
+    "author": "小林おむすけ",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_saikurubiyori.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/saikurubiyori/"
+  },
+  {
+    "name": "極東ネクロマンス",
+    "author": "那波歩才",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_necromance.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/necromance/"
+  },
+  {
+    "name": "僕のヒーローアカデミア",
+    "author": "堀越耕平",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_myhero.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/myhero/"
+  },
+  {
+    "name": "Dear Anemone",
+    "author": "松井 琳",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_anemone.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/anemone/"
+  },
+  {
+    "name": "グリーングリーングリーンズ",
+    "author": "寺坂研人",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_greengreengreens.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/greengreengreens/"
+  },
+  {
+    "name": "累々戦記",
+    "author": "雨宮ケント",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ruiruisenki.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ruiruisenki/"
+  },
+  {
+    "name": "ツーオンアイス",
+    "author": "逸茂エルク",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_twoonice.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/twoonice/"
+  },
+  {
+    "name": "魔々勇々",
+    "author": "林 快彦",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_mamayuyu.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/mamayuyu/"
+  },
+  {
+    "name": "アスミカケル",
+    "author": "川田",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_asumi.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/asumi/"
+  },
+  {
+    "name": "暗号学園のいろは",
+    "author": "原作：西尾維新 作画：岩崎優次",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_angou.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/angou/"
+  },
+  {
+    "name": "アイスヘッドギル",
+    "author": "蜂矢育生",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_icehead.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/icehead/"
+  },
+  {
+    "name": "一ノ瀬家の大罪",
+    "author": "タイザン5",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ichinoseke.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ichinoseke/"
+  },
+  {
+    "name": "ドリトライ",
+    "author": "雲母坂盾",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_doritorai.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/doritorai/"
+  },
+  {
+    "name": "テンマクキネマ",
+    "author": "附田祐斗・佐伯 俊",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_tenmakukinema.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/tenmakukinema/"
+  },
+  {
+    "name": "人造人間100",
+    "author": "江ノ島だいすけ",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_jinzou.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/jinzou/"
+  },
+  {
+    "name": "マッシュル-MASHLE-",
+    "author": "甲本 一",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_mashle.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/mashle/"
+  },
+  {
+    "name": "イチゴーキ！操縦中",
+    "author": "林 聖二",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ichigoki.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ichigoki/"
+  },
+  {
+    "name": "ギンカとリューナ",
+    "author": "渡辺シンペイ",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ginka.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ginka/"
+  },
+  {
+    "name": "大東京鬼嫁伝",
+    "author": "仲間只一",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_oniyomeden.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/oniyomeden/"
+  },
+  {
+    "name": "PPPPPP",
+    "author": "マポロ3号",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_pppppp.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/pppppp/"
+  },
+  {
+    "name": "高校生家族",
+    "author": "仲間りょう",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_koukousei.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/koukousei/"
+  },
+  {
+    "name": "ALIENS AREA",
+    "author": "那波歩才",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_aliensarea.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/aliensarea/"
+  },
+  {
+    "name": "すごいスマホ",
+    "author": "冨澤浩気・肥田野健太郎",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_sugoi.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/sugoi/"
+  },
+  {
+    "name": "地球の子",
+    "author": "神海英雄",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_chikyu.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/chikyu/"
+  },
+  {
+    "name": "ドロンドロロン",
+    "author": "大須賀玄",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_doron.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/doron/"
+  },
+  {
+    "name": "守れ！しゅごまる",
+    "author": "伊原大貴",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_shugomaru.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/shugomaru/"
+  },
+  {
+    "name": "アヤシモン",
+    "author": "賀来ゆうじ",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ayashimon.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ayashimon/"
+  },
+  {
+    "name": "あやかしトライアングル",
+    "author": "矢吹健太朗",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ayakashi.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ayakashi/"
+  },
+  {
+    "name": "Dr.STONE",
+    "author": "原作：稲垣理一郎 作画：Boichi",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_drstone.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/drstone/"
+  },
+  {
+    "name": "破壊神マグちゃん",
+    "author": "上木 敬",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_maguchan.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/maguchan/"
+  },
+  {
+    "name": "超能力者いのうさん。",
+    "author": "久下 翼｜電子版少年ジャンプ限定連載",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_inousan.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/inousan/"
+  },
+  {
+    "name": "NERU-武芸道行-",
+    "author": "比良賀みん也",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_neru-bugei.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/neru-bugei/"
+  },
+  {
+    "name": "レッドフード",
+    "author": "川口勇貴",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_redhood.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/redhood/"
+  },
+  {
+    "name": "アメノフル",
+    "author": "原作：たけぐし一本　漫画：みたらし三大",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_amenofuru.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/amenofuru/"
+  },
+  {
+    "name": "クーロンズ・ボール・パレード",
+    "author": "原作:鎌田幹康　作画:福井あしび",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_kbp.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/kbp/"
+  },
+  {
+    "name": "アイテルシー",
+    "author": "稲岡和佐",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_itellc.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/itellc/"
+  },
+  {
+    "name": "灼熱のニライカナイ",
+    "author": "田村隆平",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_niraikanai.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/niraikanai/"
+  },
+  {
+    "name": "BUILD KING",
+    "author": "島袋光年",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_build.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/build/"
+  },
+  {
+    "name": "仄見える少年",
+    "author": "原作：後藤冬吾　漫画：松浦健人",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_honomieru.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/honomieru/"
+  },
+  {
+    "name": "ぼくらの血盟",
+    "author": "かかずかず",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ketsumei.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ketsumei/"
+  },
+  {
+    "name": "森林王者モリキング",
+    "author": "長谷川智広",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_moriking.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/moriking/"
+  },
+  {
+    "name": "AGRAVITY BOYS",
+    "author": "中村充志",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_agravity.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/agravity/"
+  },
+  {
+    "name": "ぼくたちは勉強ができない",
+    "author": "筒井大志",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_bokuben.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/bokuben/"
+  },
+  {
+    "name": "チェンソーマン",
+    "author": "藤本タツキ",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_chainsaw.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/chainsaw/"
+  },
+  {
+    "name": "鬼滅の刃 煉獄杏寿郎 外伝",
+    "author": "平野稜二　原作「鬼滅の刃」(吾峠呼世晴)より",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_kimetsu_rengoku.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/kimetsu_rengoku/"
+  },
+  {
+    "name": "武芸道行 NERU",
+    "author": "比良賀みん也｜電子版 少年ジャンプ限定連載",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_neru.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/neru/"
+  },
+  {
+    "name": "BURN THE WITCH",
+    "author": "久保帯人",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_btw.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/btw/"
+  },
+  {
+    "name": "ブンキテン",
+    "author": "稲岡和佐｜電子版 少年ジャンプ限定連載",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_bunkiten.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/bunkiten/"
+  },
+  {
+    "name": "タイムパラドクスゴーストライター",
+    "author": "原作：市真ケンジ／作画：伊達恒大",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ghostwriter.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ghostwriter/"
+  },
+  {
+    "name": "ボーンコレクション",
+    "author": "雲母坂盾",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_bonecollection.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/bonecollection/"
+  },
+  {
+    "name": "ミタマセキュ霊ティ",
+    "author": "鳩胸つるん",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_mitama.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/mitama/"
+  },
+  {
+    "name": "ハイキュー!!",
+    "author": "古舘春一",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_haikyu.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/haikyu/"
+  },
+  {
+    "name": "魔女の守人",
+    "author": "坂野 旭",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_moribito.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/moribito/"
+  },
+  {
+    "name": "約束のネバーランド",
+    "author": "原作:白井カイウ　作画:出水ぽすか",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_neverland.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/neverland/"
+  },
+  {
+    "name": "ゆらぎ荘の幽奈さん",
+    "author": "ミウラタダヒロ",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_yuragisou.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/yuragisou/"
+  },
+  {
+    "name": "鬼滅の刃",
+    "author": "吾峠呼世晴",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_kimetsu.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/kimetsu/"
+  },
+  {
+    "name": "ZIPMAN!!",
+    "author": "芝田優作",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_zipman.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/zipman/"
+  },
+  {
+    "name": "Dr.STONE reboot：百夜",
+    "author": "原作：稲垣理一郎・Boichi　ストーリー・漫画：Boichi",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_drstone-re.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/drstone-re/"
+  },
+  {
+    "name": "サムライ8 八丸伝",
+    "author": "岸本斉史・大久保彰",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_samurai8.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/samurai8/"
+  },
+  {
+    "name": "トーキョー忍スクワッド",
+    "author": "田中勇輝・松浦健人",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_tss.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/tss/"
+  },
+  {
+    "name": "ビーストチルドレン",
+    "author": "寺坂研人",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_beastchildren.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/beastchildren/"
+  },
+  {
+    "name": "ふたりの太星",
+    "author": "福田健太郎",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_taisei.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/taisei/"
+  },
+  {
+    "name": "神緒ゆいは髪を結い",
+    "author": "椎橋 寛",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_kamioyui.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/kamioyui/"
+  },
+  {
+    "name": "最後の西遊記",
+    "author": "野々上大二郎",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_saiyuuki.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/saiyuuki/"
+  },
+  {
+    "name": "火ノ丸相撲",
+    "author": "川田",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_hinomaru.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/hinomaru/"
+  },
+  {
+    "name": "食戟のソーマ",
+    "author": "附田祐斗・佐伯 俊・森崎友紀",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_soma.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/soma/"
+  },
+  {
+    "name": "BORUTO-ボルト- -NARUTO NEXT GENERATIONS-",
+    "author": "原作・監修 岸本斉史  漫画 池本幹雄 脚本 小太刀右京",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_boruto.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/boruto/"
+  },
+  {
+    "name": "思春期ルネサンス！ダビデ君",
+    "author": "黒木雄心",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_david.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/david/"
+  },
+  {
+    "name": "ジモトがジャパン",
+    "author": "林 聖二",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_jimoto.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/jimoto/"
+  },
+  {
+    "name": "獄丁ヒグマ",
+    "author": "帆上夏希",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_higuma.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/higuma/"
+  },
+  {
+    "name": "ne0;lation",
+    "author": "原作：平尾友秀　漫画：依田瑞稀",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ne0lation.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ne0lation/"
+  },
+  {
+    "name": "ワールドトリガー",
+    "author": "葦原大介",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_world.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/world/"
+  },
+  {
+    "name": "THE COMIQ",
+    "author": "高橋和希",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_comiq.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/comiq/"
+  },
+  {
+    "name": "アリスと太陽",
+    "author": "凸ノ高秀",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_alice.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/alice/"
+  },
+  {
+    "name": "総合時間事業会社 代表取締役社長専属秘書 田中誠司",
+    "author": "天塚啓示",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_tanakaseiji.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/tanakaseiji/"
+  },
+  {
+    "name": "銀魂",
+    "author": "空知英秋",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_gintama.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/gintama/"
+  },
+  {
+    "name": "キミを侵略せよ！",
+    "author": "稲岡和佐",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_shinryaku.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/shinryaku/"
+  },
+  {
+    "name": "紅葉の棋節",
+    "author": "里庄真芳",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_momiji.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/momiji/"
+  },
+  {
+    "name": "ノアズノーツ",
+    "author": "池沢春人",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_noahs.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/noahs/"
+  },
+  {
+    "name": "ジガ-ZIGA-",
+    "author": "原作：佐野ロクロウ　漫画：肥田野健太郎",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ziga.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ziga/"
+  },
+  {
+    "name": "ROBOT×LASERBEAM",
+    "author": "藤巻忠俊",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_robolb.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/robolb/"
+  },
+  {
+    "name": "トマトイプーのリコピン",
+    "author": "大石浩二",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_lycopene.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/lycopene/"
+  },
+  {
+    "name": "BOZEBEATS",
+    "author": "平野稜二",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_bozebeats.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/bozebeats/"
+  },
+  {
+    "name": "青春兵器ナンバーワン",
+    "author": "長谷川智広",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_numberone.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/numberone/"
+  },
+  {
+    "name": "斉木楠雄のΨ難",
+    "author": "麻生周一",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_saiki.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/saiki/"
+  },
+  {
+    "name": "ゴーレムハーツ",
+    "author": "大須賀玄",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_golemhearts.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/golemhearts/"
+  },
+  {
+    "name": "フルドライブ",
+    "author": "小野玄暉",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_fulldrive.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/fulldrive/"
+  },
+  {
+    "name": "クロスアカウント",
+    "author": "伊達恒大",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_cross-account.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/cross-account/"
+  },
+  {
+    "name": "シューダン！",
+    "author": "横田卓馬",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_shudan.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/shudan/"
+  },
+  {
+    "name": "腹ペコのマリー",
+    "author": "田村隆平",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_marie.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/marie/"
+  },
+  {
+    "name": "ポロの留学記",
+    "author": "権平ひつじ",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_poro.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/poro/"
+  },
+  {
+    "name": "U19",
+    "author": "木村勇治",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_u19.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/u19/"
+  },
+  {
+    "name": "オレゴラッソ",
+    "author": "馬上鷹将",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_oregorasso.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/oregorasso/"
+  },
+  {
+    "name": "デモンズプラン",
+    "author": "岡本喜道",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_demonsplan.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/demonsplan/"
+  },
+  {
+    "name": "歪のアマルガム",
+    "author": "石山 諒",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ibitsunoamalgam.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ibitsunoamalgam/"
+  },
+  {
+    "name": "レッドスプライト",
+    "author": "屋宜知宏",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_redsprite.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/redsprite/"
+  },
+  {
+    "name": "ラブラッシュ！",
+    "author": "山本亮平",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_loverush.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/loverush/"
+  },
+  {
+    "name": "たくあんとバツの日常閻魔帳",
+    "author": "井谷賢太郎",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_takuan.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/takuan/"
+  },
+  {
+    "name": "バディストライク",
+    "author": "KAITO",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_buddy-strike.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/buddy-strike/"
+  },
+  {
+    "name": "左門くんはサモナー",
+    "author": "沼駿",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_summoner.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/summoner/"
+  },
+  {
+    "name": "ものの歩",
+    "author": "池沢春人",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_mononofu.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/mononofu/"
+  },
+  {
+    "name": "ベストブルー",
+    "author": "平方昌宏",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_bestblue.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/bestblue/"
+  },
+  {
+    "name": "デビリーマン",
+    "author": "福田健太郎",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_devilyman.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/devilyman/"
+  },
+  {
+    "name": "レディ・ジャスティス",
+    "author": "荻野ケン",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_lady-justice.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/lady-justice/"
+  },
+  {
+    "name": "背すじをピン！と～鹿高競技ダンス部へようこそ～",
+    "author": "横田卓馬",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_sesuji.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/sesuji/"
+  },
+  {
+    "name": "NARUTO-ナルト-外伝 ～七代目火影と緋色の花つ月～",
+    "author": "岸本斉史",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_naruto-gaiden.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/naruto-gaiden/"
+  },
+  {
+    "name": "Ultra Battle Satellite",
+    "author": "打見佑祐",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ubs.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ubs/"
+  },
+  {
+    "name": "改造人間ロギイ",
+    "author": "三木 有",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_roggy.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/roggy/"
+  },
+  {
+    "name": "カガミガミ",
+    "author": "岩代俊明",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_kagami.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/kagami/"
+  },
+  {
+    "name": "学糾法廷",
+    "author": "原作：榎 伸晃　漫画：小畑 健",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_gakkyu.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/gakkyu/"
+  },
+  {
+    "name": "E-ROBOT",
+    "author": "山本亮平",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_erobot.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/erobot/"
+  },
+  {
+    "name": "卓上のアゲハ",
+    "author": "古屋 樹",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ageha.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ageha/"
+  },
+  {
+    "name": "Sporting Salt",
+    "author": "久保田ゆうと",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_salt.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/salt/"
+  },
+  {
+    "name": "ハイファイクラスタ",
+    "author": "後藤逸平",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_hifi.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/hifi/"
+  },
+  {
+    "name": "ジュウドウズ",
+    "author": "近藤信輔",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_judos.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/judos/"
+  },
+  {
+    "name": "ヨアケモノ",
+    "author": "芝田優作",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_yoakemono.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/yoakemono/"
+  },
+  {
+    "name": "三ツ首コンドル",
+    "author": "石山 諒",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_condor.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/condor/"
+  },
+  {
+    "name": "TOKYO WONDER BOYS",
+    "author": "下山健人×伊達恒大",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_twb.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/twb/"
+  },
+  {
+    "name": "ステルス交境曲",
+    "author": "成田良悟・天野洋一",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_stealth.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/stealth/"
+  },
+  {
+    "name": "i・ショウジョ",
+    "author": "高山としのり",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ishojo.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ishojo/"
+  },
+  {
+    "name": "ILLEGAL RARE",
+    "author": "椎橋 寛",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_illegal.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/illegal/"
+  },
+  {
+    "name": "アイアンナイト",
+    "author": "屋宜知宏",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ironknight.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ironknight/"
+  },
+  {
+    "name": "磯部磯兵衛物語～浮世はつらいよ～",
+    "author": "仲間りょう",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_isobee.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/isobee/"
+  },
+  {
+    "name": "恋のキューピッド 焼野原塵",
+    "author": "長谷川智広",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_yakenohara.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/yakenohara/"
+  },
+  {
+    "name": "HACHI-東京23宮-",
+    "author": "西 義之",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_hachi.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/hachi/"
+  },
+  {
+    "name": "ひめドル!!",
+    "author": "今日和老",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_himedol.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/himedol/"
+  },
+  {
+    "name": "クロクロク",
+    "author": "中村充志",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_kurokuro.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/kurokuro/"
+  },
+  {
+    "name": "銀河パトロール ジャコ",
+    "author": "鳥山 明",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_jaco.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/jaco/"
+  },
+  {
+    "name": "SOUL CATCHER（S）",
+    "author": "神海英雄",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_soul.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/soul/"
+  },
+  {
+    "name": "暗殺教室",
+    "author": "松井優征",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_ansatsu.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/ansatsu/"
+  },
+  {
+    "name": "ニセコイ",
+    "author": "古味直志",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_nisekoi.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/nisekoi/"
+  },
+  {
+    "name": "べるぜバブ",
+    "author": "田村隆平",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_beelze.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/beelze/"
+  },
+  {
+    "name": "トリコ",
+    "author": "島袋光年",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_toriko.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/toriko/"
+  },
+  {
+    "name": "こちら葛飾区亀有公園前派出所",
+    "author": "秋本 治",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_kochi.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/kochi/"
+  },
+  {
+    "name": "黒子のバスケ",
+    "author": "藤巻忠俊",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_kuroko.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/kuroko/"
+  },
+  {
+    "name": "BLEACH",
+    "author": "久保帯人",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_bleach.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/bleach/"
+  },
+  {
+    "name": "NARUTO-ナルト-",
+    "author": "岸本斉史",
+    "src": "https://www.shonenjump.com/j/rensai/img/main_naruto.jpg",
+    "href": "https://www.shonenjump.com/j/rensai/naruto/"
+  }
+]

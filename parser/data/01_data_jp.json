@@ -1,0 +1,1136 @@
+[
+  {
+    "name": "ONE PIECE",
+    "abbr": "onepiece",
+    "ongoing": true,
+    "author": "\u5c3e\u7530\u6804\u4e00\u90ce"
+  },
+  {
+    "name": "\u60aa\u7953\u58eb\u306e\u30ad\u30e8\u30b7\u304f\u3093",
+    "abbr": "exorcistkiyoshi",
+    "ongoing": true,
+    "author": "\u81fc\u4e95\u5f70\u4e00"
+  },
+  {
+    "name": "\u3057\u306e\u3073\u3054\u3068",
+    "abbr": "shinobigoto",
+    "ongoing": true,
+    "author": "\u539f\u4f5c\uff1a\u305f\u3051\u3050\u3057\u4e00\u672c \u6f2b\u753b\uff1a\u307f\u305f\u3089\u3057\u4e09\u5927"
+  },
+  {
+    "name": "\u30a2\u30cb\u30de\u30eb\u30b7\u30b0\u30ca\u30eb",
+    "abbr": "animalsignal",
+    "ongoing": true,
+    "author": "\u539f\u4f5c\uff1a\u6625\u539f\u30ed\u30d3\u30f3\u30bd\u30f3 \u4f5c\u753b\uff1a\u7b52\u4e95\u5927\u5fd7"
+  },
+  {
+    "name": "\u3042\u304b\u306d\u567a",
+    "abbr": "akane",
+    "ongoing": true,
+    "author": "\u539f\u4f5c\uff1a\u672b\u6c38\u88d5\u6a39 \u4f5c\u753b\uff1a\u99ac\u4e0a\u9df9\u5c06"
+  },
+  {
+    "name": "HAL FORMULA",
+    "abbr": "halformula",
+    "ongoing": true,
+    "author": "\u5bfa\u5742\u7814\u4eba"
+  },
+  {
+    "name": "\u3055\u3080\u308f\u3093\u3078\u308b\u3064",
+    "abbr": "someone",
+    "ongoing": true,
+    "author": "\u30e4\u30de\u30ce\u30a8\u30a4"
+  },
+  {
+    "name": "\u9b54\u7537\u306e\u30a4\u30c1",
+    "abbr": "madannoichi",
+    "ongoing": true,
+    "author": "\u539f\u4f5c\uff1a\u897f\u4fee \u4f5c\u753b\uff1a\u5b87\u4f50\u5d0e\u3057\u308d"
+  },
+  {
+    "name": "\u30b8\u30e3\u30f3\u304c\u3042\u3076\u306a\u3044\uff01",
+    "abbr": "jangaabunai",
+    "ongoing": true,
+    "author": "\u4ef2\u9593\u308a\u3087\u3046"
+  },
+  {
+    "name": "\u30ab\u30b0\u30e9\u30d0\u30c1",
+    "abbr": "kagurabachi",
+    "ongoing": true,
+    "author": "\u5916\u8597 \u5065"
+  },
+  {
+    "name": "UNDER DOCTOR",
+    "abbr": "underdoctor",
+    "ongoing": true,
+    "author": "\u8c37\u672c\u4eca\u65e5"
+  },
+  {
+    "name": "\u9d7a\u306e\u9670\u967d\u5e2b",
+    "abbr": "nueno",
+    "ongoing": true,
+    "author": "\u5ddd\u6c5f\u5eb7\u592a"
+  },
+  {
+    "name": "\u9280\u5ea7\u88cf\u901a\u308a\u4ea4\u756a\u306e\u65e5\u6708\u3055\u3093",
+    "abbr": "hizukisan",
+    "ongoing": true,
+    "author": "\u6a29\u5e73\u3072\u3064\u3058"
+  },
+  {
+    "name": "\u3068\u306a\u308a\u306e\u30c6\u30cb\u30b9\u90e8\u306e\u30ad\u30df\u3068\u3002",
+    "abbr": "tonarinotenisubu",
+    "ongoing": true,
+    "author": "\u7b20\u5c4b\u5fcd"
+  },
+  {
+    "name": "2\u5e74B\u7d44 \u52c7\u8005\u30c7\u30b9\u30c8\u30ed\u30a4\u30e4\u30fc\u305a",
+    "abbr": "bravedestroyers",
+    "ongoing": true,
+    "author": "\u7a7a\u77e5\u82f1\u79cb"
+  },
+  {
+    "name": "\u30ed\u30af\u306e\u304a\u304b\u3057\u306a\u5bb6",
+    "abbr": "roku",
+    "ongoing": true,
+    "author": "\u4e2d\u6751\u5145\u5fd7"
+  },
+  {
+    "name": "\u30a6\u30e9\u306e\u30ec\u30dd\u30fc\u30c8",
+    "abbr": "uranoreport",
+    "ongoing": true,
+    "author": "\u539f\u4f5c\uff1a\u6cbc\u99ff\u3000\u4f5c\u753b\uff1a\u9ed2\u6728\u96c4\u5fc3"
+  },
+  {
+    "name": "\u30b0\u30ec\u30a4\u30ad\u30fc\u30b9\u306e\u9b54\u754c\u8a9e\u8a33\u9332",
+    "abbr": "glaykeith",
+    "ongoing": true,
+    "author": "\u5e06\u4e0a\u590f\u5e0c"
+  },
+  {
+    "name": "\u30eb\u30ea\u30c9\u30e9\u30b4\u30f3",
+    "abbr": "ruri",
+    "ongoing": true,
+    "author": "\u771e\u85e4\u96c5\u8208"
+  },
+  {
+    "name": "\u50d5\u3068\u30ed\u30dc\u30b3",
+    "abbr": "roboko",
+    "ongoing": true,
+    "author": "\u5bae\u5d0e\u5468\u5e73"
+  },
+  {
+    "name": "HUNTER\u00d7HUNTER",
+    "abbr": "hunter",
+    "ongoing": false,
+    "author": "\u51a8\u6a2b\u7fa9\u535a"
+  },
+  {
+    "name": "\u30ab\u30ce\u30f3\u30de\u30b9\u30bf\u30fc",
+    "abbr": "cannonmaster",
+    "ongoing": false,
+    "author": "\u753a\u7530\u9e97\u5f25"
+  },
+  {
+    "name": "SAKAMOTO DAYS",
+    "abbr": "sakamoto",
+    "ongoing": false,
+    "author": "\u9234\u6728\u7950\u6597"
+  },
+  {
+    "name": "\u30a6\u30a3\u30c3\u30c1\u30a6\u30a9\u30c3\u30c1",
+    "abbr": "witch",
+    "ongoing": false,
+    "author": "\u7be0\u539f\u5065\u592a"
+  },
+  {
+    "name": "\u590f\u3068\u86cd\u7c60",
+    "abbr": "natsutomushikago",
+    "ongoing": false,
+    "author": "\u91cc\u5e84\u30de\u30b5\u30e8\u30b7"
+  },
+  {
+    "name": "\u56de\u6483\u306e\u30ad\u30ca\u30c8",
+    "abbr": "kaigekinokinato",
+    "ongoing": false,
+    "author": "\u96e8\u5bae\u30b1\u30f3\u30c8"
+  },
+  {
+    "name": "\u30a2\u30aa\u306e\u30cf\u30b3",
+    "abbr": "aonohako",
+    "ongoing": false,
+    "author": "\u4e09\u6d66 \u7cc0"
+  },
+  {
+    "name": "\u3072\u307e\u3066\u3093\uff01",
+    "abbr": "himaten",
+    "ongoing": false,
+    "author": "\u5c0f\u91ce\u7384\u6689"
+  },
+  {
+    "name": "\u30a8\u30a4\u30ea\u30a2\u30f3\u30d8\u30c3\u30c9\u30d0\u30c3\u30c8",
+    "abbr": "alienheadbutt",
+    "ongoing": false,
+    "author": "\u72ac\u5c45 \u5f70"
+  },
+  {
+    "name": "\u30d6\u30e9\u30c3\u30af\u30af\u30ed\u30fc\u30d0\u30fc",
+    "abbr": "bclover",
+    "ongoing": false,
+    "author": "\u7530\u7560\u88d5\u57fa"
+  },
+  {
+    "name": "JK\u52c7\u8005\u3068\u96a0\u5c45\u9b54\u738b",
+    "abbr": "jkyushainkyomao",
+    "ongoing": false,
+    "author": "\u521d\u96db\u307e\u3064\u308a"
+  },
+  {
+    "name": "\u96a3\u306e\u5c0f\u526f\u5ddd",
+    "abbr": "osoegawa",
+    "ongoing": false,
+    "author": "\u934b\u30d2\u30c7\u30a2\u30ad"
+  },
+  {
+    "name": "\u30b4\u30f3\u30ed\u30f3\u30fb\u30a8\u30c3\u30b0",
+    "abbr": "gonronegg",
+    "ongoing": false,
+    "author": "\u8c37\u5d0e\u4fee\u5e73"
+  },
+  {
+    "name": "\u546a\u8853\u5efb\u6226\u2261",
+    "abbr": "jujutsu-modulo",
+    "ongoing": false,
+    "author": "\u82a5\u898b\u4e0b\u3005\u30fb\u5ca9\u5d0e\u512a\u6b21"
+  },
+  {
+    "name": "\u9003\u3052\u4e0a\u624b\u306e\u82e5\u541b",
+    "abbr": "nigejozu",
+    "ongoing": false,
+    "author": "\u677e\u4e95\u512a\u5f81"
+  },
+  {
+    "name": "\u30cf\u30eb\u30ab\u30bc\u30de\u30a6\u30f3\u30c9",
+    "abbr": "harukazemound",
+    "ongoing": false,
+    "author": "\u5f8c\u85e4\u51ac\u543e\u30fb\u677e\u6d66\u5065\u4eba"
+  },
+  {
+    "name": "\u706f\u706b\u306e\u30aa\u30c6\u30eb",
+    "abbr": "tomoshibinootel",
+    "ongoing": false,
+    "author": "\u5ddd\u53e3\u52c7\u8cb4"
+  },
+  {
+    "name": "\u30d4\u30f3\u30b0\u30dd\u30f3\u30b0",
+    "abbr": "pingpong",
+    "ongoing": false,
+    "author": "\u7247\u5ca1\u8a89\u6674"
+  },
+  {
+    "name": "\u30a8\u30ad\u30c7\u30f3\u30d6\u30ed\u30b9",
+    "abbr": "ekidenbros",
+    "ongoing": false,
+    "author": "\u91ce\u4e43\u5927\u751f"
+  },
+  {
+    "name": "\u30ab\u30a8\u30c7\u30ac\u30df",
+    "abbr": "kaedegami",
+    "ongoing": false,
+    "author": "\u9065\u5ddd \u6f64"
+  },
+  {
+    "name": "NICE PRISON",
+    "abbr": "niceprison",
+    "ongoing": false,
+    "author": "\u3059\u304c\u306c\u307e\u305f\u3064\u3084"
+  },
+  {
+    "name": "\u30ad\u30eb\u30a2\u30aa",
+    "abbr": "killblue",
+    "ongoing": false,
+    "author": "\u85e4\u5dfb\u5fe0\u4fca"
+  },
+  {
+    "name": "B\u306e\u661f\u7dda",
+    "abbr": "bnoseisen",
+    "ongoing": false,
+    "author": "\u6797 \u5b88\u5927"
+  },
+  {
+    "name": "\u30a8\u30f3\u30d0\u30fc\u30ba",
+    "abbr": "embers",
+    "ongoing": false,
+    "author": "\u539f\u4f5c\uff1a\u8eca\u88c2\u572d \u4f5c\u753b\uff1a\u897f\u4e95\u8061\u592a\u90ce"
+  },
+  {
+    "name": "\u30b7\u30c9\u30fb\u30af\u30e9\u30d5\u30c8\u306e\u6700\u7d42\u63a8\u7406",
+    "abbr": "sydcraft",
+    "ongoing": false,
+    "author": "\u7b52\u4e95\u5927\u5fd7"
+  },
+  {
+    "name": "\u8d85\u5de1\uff01\u8d85\u6761\u5148\u8f29",
+    "abbr": "chojo",
+    "ongoing": false,
+    "author": "\u6cbc\u99ff"
+  },
+  {
+    "name": "\u9858\u3044\u306e\u30a2\u30b9\u30c8\u30ed",
+    "abbr": "astro",
+    "ongoing": false,
+    "author": "\u548c\u4e45\u4e95\u5065"
+  },
+  {
+    "name": "\u767d\u5353 HAKUTAKU",
+    "abbr": "hakutaku",
+    "ongoing": false,
+    "author": "\u77f3\u5ddd\u5149\u8cb4"
+  },
+  {
+    "name": "\u30a2\u30f3\u30c7\u30c3\u30c9\u30a2\u30f3\u30e9\u30c3\u30af",
+    "abbr": "undead",
+    "ongoing": false,
+    "author": "\u6238\u585a\u6176\u6587"
+  },
+  {
+    "name": "\u591c\u685c\u3055\u3093\u3061\u306e\u5927\u4f5c\u6226",
+    "abbr": "yozakura",
+    "ongoing": false,
+    "author": "\u6a29\u5e73\u3072\u3064\u3058"
+  },
+  {
+    "name": "\u5996\u602a\u30d0\u30b9\u30bf\u30fc\u6751\u4e0a",
+    "abbr": "youkaibuster",
+    "ongoing": false,
+    "author": "\u4f0a\u539f\u5927\u8cb4"
+  },
+  {
+    "name": "\u546a\u8853\u5efb\u6226",
+    "abbr": "jujutsu",
+    "ongoing": false,
+    "author": "\u82a5\u898b\u4e0b\u3005"
+  },
+  {
+    "name": "\u3055\u3044\u304f\u308b\u3073\u3088\u308a",
+    "abbr": "saikurubiyori",
+    "ongoing": false,
+    "author": "\u5c0f\u6797\u304a\u3080\u3059\u3051"
+  },
+  {
+    "name": "\u6975\u6771\u30cd\u30af\u30ed\u30de\u30f3\u30b9",
+    "abbr": "necromance",
+    "ongoing": false,
+    "author": "\u90a3\u6ce2\u6b69\u624d"
+  },
+  {
+    "name": "\u50d5\u306e\u30d2\u30fc\u30ed\u30fc\u30a2\u30ab\u30c7\u30df\u30a2",
+    "abbr": "myhero",
+    "ongoing": false,
+    "author": "\u5800\u8d8a\u8015\u5e73"
+  },
+  {
+    "name": "Dear Anemone",
+    "abbr": "anemone",
+    "ongoing": false,
+    "author": "\u677e\u4e95 \u7433"
+  },
+  {
+    "name": "\u30b0\u30ea\u30fc\u30f3\u30b0\u30ea\u30fc\u30f3\u30b0\u30ea\u30fc\u30f3\u30ba",
+    "abbr": "greengreengreens",
+    "ongoing": false,
+    "author": "\u5bfa\u5742\u7814\u4eba"
+  },
+  {
+    "name": "\u7d2f\u3005\u6226\u8a18",
+    "abbr": "ruiruisenki",
+    "ongoing": false,
+    "author": "\u96e8\u5bae\u30b1\u30f3\u30c8"
+  },
+  {
+    "name": "\u30c4\u30fc\u30aa\u30f3\u30a2\u30a4\u30b9",
+    "abbr": "twoonice",
+    "ongoing": false,
+    "author": "\u9038\u8302\u30a8\u30eb\u30af"
+  },
+  {
+    "name": "\u9b54\u3005\u52c7\u3005",
+    "abbr": "mamayuyu",
+    "ongoing": false,
+    "author": "\u6797 \u5feb\u5f66"
+  },
+  {
+    "name": "\u30a2\u30b9\u30df\u30ab\u30b1\u30eb",
+    "abbr": "asumi",
+    "ongoing": false,
+    "author": "\u5ddd\u7530"
+  },
+  {
+    "name": "\u6697\u53f7\u5b66\u5712\u306e\u3044\u308d\u306f",
+    "abbr": "angou",
+    "ongoing": false,
+    "author": "\u539f\u4f5c\uff1a\u897f\u5c3e\u7dad\u65b0 \u4f5c\u753b\uff1a\u5ca9\u5d0e\u512a\u6b21"
+  },
+  {
+    "name": "\u30a2\u30a4\u30b9\u30d8\u30c3\u30c9\u30ae\u30eb",
+    "abbr": "icehead",
+    "ongoing": false,
+    "author": "\u8702\u77e2\u80b2\u751f"
+  },
+  {
+    "name": "\u4e00\u30ce\u702c\u5bb6\u306e\u5927\u7f6a",
+    "abbr": "ichinoseke",
+    "ongoing": false,
+    "author": "\u30bf\u30a4\u30b6\u30f35"
+  },
+  {
+    "name": "\u30c9\u30ea\u30c8\u30e9\u30a4",
+    "abbr": "doritorai",
+    "ongoing": false,
+    "author": "\u96f2\u6bcd\u5742\u76fe"
+  },
+  {
+    "name": "\u30c6\u30f3\u30de\u30af\u30ad\u30cd\u30de",
+    "abbr": "tenmakukinema",
+    "ongoing": false,
+    "author": "\u9644\u7530\u7950\u6597\u30fb\u4f50\u4f2f \u4fca"
+  },
+  {
+    "name": "\u4eba\u9020\u4eba\u9593100",
+    "abbr": "jinzou",
+    "ongoing": false,
+    "author": "\u6c5f\u30ce\u5cf6\u3060\u3044\u3059\u3051"
+  },
+  {
+    "name": "\u30de\u30c3\u30b7\u30e5\u30eb-MASHLE-",
+    "abbr": "mashle",
+    "ongoing": false,
+    "author": "\u7532\u672c \u4e00"
+  },
+  {
+    "name": "\u30a4\u30c1\u30b4\u30fc\u30ad\uff01\u64cd\u7e26\u4e2d",
+    "abbr": "ichigoki",
+    "ongoing": false,
+    "author": "\u6797 \u8056\u4e8c"
+  },
+  {
+    "name": "\u30ae\u30f3\u30ab\u3068\u30ea\u30e5\u30fc\u30ca",
+    "abbr": "ginka",
+    "ongoing": false,
+    "author": "\u6e21\u8fba\u30b7\u30f3\u30da\u30a4"
+  },
+  {
+    "name": "\u5927\u6771\u4eac\u9b3c\u5ac1\u4f1d",
+    "abbr": "oniyomeden",
+    "ongoing": false,
+    "author": "\u4ef2\u9593\u53ea\u4e00"
+  },
+  {
+    "name": "PPPPPP",
+    "abbr": "pppppp",
+    "ongoing": false,
+    "author": "\u30de\u30dd\u30ed3\u53f7"
+  },
+  {
+    "name": "\u9ad8\u6821\u751f\u5bb6\u65cf",
+    "abbr": "koukousei",
+    "ongoing": false,
+    "author": "\u4ef2\u9593\u308a\u3087\u3046"
+  },
+  {
+    "name": "ALIENS AREA",
+    "abbr": "aliensarea",
+    "ongoing": false,
+    "author": "\u90a3\u6ce2\u6b69\u624d"
+  },
+  {
+    "name": "\u3059\u3054\u3044\u30b9\u30de\u30db",
+    "abbr": "sugoi",
+    "ongoing": false,
+    "author": "\u51a8\u6fa4\u6d69\u6c17\u30fb\u80a5\u7530\u91ce\u5065\u592a\u90ce"
+  },
+  {
+    "name": "\u5730\u7403\u306e\u5b50",
+    "abbr": "chikyu",
+    "ongoing": false,
+    "author": "\u795e\u6d77\u82f1\u96c4"
+  },
+  {
+    "name": "\u30c9\u30ed\u30f3\u30c9\u30ed\u30ed\u30f3",
+    "abbr": "doron",
+    "ongoing": false,
+    "author": "\u5927\u9808\u8cc0\u7384"
+  },
+  {
+    "name": "\u5b88\u308c\uff01\u3057\u3085\u3054\u307e\u308b",
+    "abbr": "shugomaru",
+    "ongoing": false,
+    "author": "\u4f0a\u539f\u5927\u8cb4"
+  },
+  {
+    "name": "\u30a2\u30e4\u30b7\u30e2\u30f3",
+    "abbr": "ayashimon",
+    "ongoing": false,
+    "author": "\u8cc0\u6765\u3086\u3046\u3058"
+  },
+  {
+    "name": "\u3042\u3084\u304b\u3057\u30c8\u30e9\u30a4\u30a2\u30f3\u30b0\u30eb",
+    "abbr": "ayakashi",
+    "ongoing": false,
+    "author": "\u77e2\u5439\u5065\u592a\u6717"
+  },
+  {
+    "name": "Dr.STONE",
+    "abbr": "drstone",
+    "ongoing": false,
+    "author": "\u539f\u4f5c\uff1a\u7a32\u57a3\u7406\u4e00\u90ce \u4f5c\u753b\uff1aBoichi"
+  },
+  {
+    "name": "\u7834\u58ca\u795e\u30de\u30b0\u3061\u3083\u3093",
+    "abbr": "maguchan",
+    "ongoing": false,
+    "author": "\u4e0a\u6728 \u656c"
+  },
+  {
+    "name": "\u8d85\u80fd\u529b\u8005\u3044\u306e\u3046\u3055\u3093\u3002",
+    "abbr": "inousan",
+    "ongoing": false,
+    "author": "\u4e45\u4e0b \u7ffc\uff5c\u96fb\u5b50\u7248\u5c11\u5e74\u30b8\u30e3\u30f3\u30d7\u9650\u5b9a\u9023\u8f09"
+  },
+  {
+    "name": "NERU-\u6b66\u82b8\u9053\u884c-",
+    "abbr": "neru-bugei",
+    "ongoing": false,
+    "author": "\u6bd4\u826f\u8cc0\u307f\u3093\u4e5f"
+  },
+  {
+    "name": "\u30ec\u30c3\u30c9\u30d5\u30fc\u30c9",
+    "abbr": "redhood",
+    "ongoing": false,
+    "author": "\u5ddd\u53e3\u52c7\u8cb4"
+  },
+  {
+    "name": "\u30a2\u30e1\u30ce\u30d5\u30eb",
+    "abbr": "amenofuru",
+    "ongoing": false,
+    "author": "\u539f\u4f5c\uff1a\u305f\u3051\u3050\u3057\u4e00\u672c\u3000\u6f2b\u753b\uff1a\u307f\u305f\u3089\u3057\u4e09\u5927"
+  },
+  {
+    "name": "\u30af\u30fc\u30ed\u30f3\u30ba\u30fb\u30dc\u30fc\u30eb\u30fb\u30d1\u30ec\u30fc\u30c9",
+    "abbr": "kbp",
+    "ongoing": false,
+    "author": "\u539f\u4f5c:\u938c\u7530\u5e79\u5eb7\u3000\u4f5c\u753b:\u798f\u4e95\u3042\u3057\u3073"
+  },
+  {
+    "name": "\u30a2\u30a4\u30c6\u30eb\u30b7\u30fc",
+    "abbr": "itellc",
+    "ongoing": false,
+    "author": "\u7a32\u5ca1\u548c\u4f50"
+  },
+  {
+    "name": "\u707c\u71b1\u306e\u30cb\u30e9\u30a4\u30ab\u30ca\u30a4",
+    "abbr": "niraikanai",
+    "ongoing": false,
+    "author": "\u7530\u6751\u9686\u5e73"
+  },
+  {
+    "name": "BUILD KING",
+    "abbr": "build",
+    "ongoing": false,
+    "author": "\u5cf6\u888b\u5149\u5e74"
+  },
+  {
+    "name": "\u4ec4\u898b\u3048\u308b\u5c11\u5e74",
+    "abbr": "honomieru",
+    "ongoing": false,
+    "author": "\u539f\u4f5c\uff1a\u5f8c\u85e4\u51ac\u543e\u3000\u6f2b\u753b\uff1a\u677e\u6d66\u5065\u4eba"
+  },
+  {
+    "name": "\u307c\u304f\u3089\u306e\u8840\u76df",
+    "abbr": "ketsumei",
+    "ongoing": false,
+    "author": "\u304b\u304b\u305a\u304b\u305a"
+  },
+  {
+    "name": "\u68ee\u6797\u738b\u8005\u30e2\u30ea\u30ad\u30f3\u30b0",
+    "abbr": "moriking",
+    "ongoing": false,
+    "author": "\u9577\u8c37\u5ddd\u667a\u5e83"
+  },
+  {
+    "name": "AGRAVITY BOYS",
+    "abbr": "agravity",
+    "ongoing": false,
+    "author": "\u4e2d\u6751\u5145\u5fd7"
+  },
+  {
+    "name": "\u307c\u304f\u305f\u3061\u306f\u52c9\u5f37\u304c\u3067\u304d\u306a\u3044",
+    "abbr": "bokuben",
+    "ongoing": false,
+    "author": "\u7b52\u4e95\u5927\u5fd7"
+  },
+  {
+    "name": "\u30c1\u30a7\u30f3\u30bd\u30fc\u30de\u30f3",
+    "abbr": "chainsaw",
+    "ongoing": false,
+    "author": "\u85e4\u672c\u30bf\u30c4\u30ad"
+  },
+  {
+    "name": "\u9b3c\u6ec5\u306e\u5203 \u7149\u7344\u674f\u5bff\u90ce \u5916\u4f1d",
+    "abbr": "kimetsu_rengoku",
+    "ongoing": false,
+    "author": "\u5e73\u91ce\u7a1c\u4e8c\u3000\u539f\u4f5c\u300c\u9b3c\u6ec5\u306e\u5203\u300d(\u543e\u5ce0\u547c\u4e16\u6674)\u3088\u308a"
+  },
+  {
+    "name": "\u6b66\u82b8\u9053\u884c NERU",
+    "abbr": "neru",
+    "ongoing": false,
+    "author": "\u6bd4\u826f\u8cc0\u307f\u3093\u4e5f\uff5c\u96fb\u5b50\u7248 \u5c11\u5e74\u30b8\u30e3\u30f3\u30d7\u9650\u5b9a\u9023\u8f09"
+  },
+  {
+    "name": "BURN THE WITCH",
+    "abbr": "btw",
+    "ongoing": false,
+    "author": "\u4e45\u4fdd\u5e2f\u4eba"
+  },
+  {
+    "name": "\u30d6\u30f3\u30ad\u30c6\u30f3",
+    "abbr": "bunkiten",
+    "ongoing": false,
+    "author": "\u7a32\u5ca1\u548c\u4f50\uff5c\u96fb\u5b50\u7248 \u5c11\u5e74\u30b8\u30e3\u30f3\u30d7\u9650\u5b9a\u9023\u8f09"
+  },
+  {
+    "name": "\u30bf\u30a4\u30e0\u30d1\u30e9\u30c9\u30af\u30b9\u30b4\u30fc\u30b9\u30c8\u30e9\u30a4\u30bf\u30fc",
+    "abbr": "ghostwriter",
+    "ongoing": false,
+    "author": "\u539f\u4f5c\uff1a\u5e02\u771f\u30b1\u30f3\u30b8\uff0f\u4f5c\u753b\uff1a\u4f0a\u9054\u6052\u5927"
+  },
+  {
+    "name": "\u30dc\u30fc\u30f3\u30b3\u30ec\u30af\u30b7\u30e7\u30f3",
+    "abbr": "bonecollection",
+    "ongoing": false,
+    "author": "\u96f2\u6bcd\u5742\u76fe"
+  },
+  {
+    "name": "\u30df\u30bf\u30de\u30bb\u30ad\u30e5\u970a\u30c6\u30a3",
+    "abbr": "mitama",
+    "ongoing": false,
+    "author": "\u9ce9\u80f8\u3064\u308b\u3093"
+  },
+  {
+    "name": "\u30cf\u30a4\u30ad\u30e5\u30fc!!",
+    "abbr": "haikyu",
+    "ongoing": false,
+    "author": "\u53e4\u8218\u6625\u4e00"
+  },
+  {
+    "name": "\u9b54\u5973\u306e\u5b88\u4eba",
+    "abbr": "moribito",
+    "ongoing": false,
+    "author": "\u5742\u91ce \u65ed"
+  },
+  {
+    "name": "\u7d04\u675f\u306e\u30cd\u30d0\u30fc\u30e9\u30f3\u30c9",
+    "abbr": "neverland",
+    "ongoing": false,
+    "author": "\u539f\u4f5c:\u767d\u4e95\u30ab\u30a4\u30a6\u3000\u4f5c\u753b:\u51fa\u6c34\u307d\u3059\u304b"
+  },
+  {
+    "name": "\u3086\u3089\u304e\u8358\u306e\u5e7d\u5948\u3055\u3093",
+    "abbr": "yuragisou",
+    "ongoing": false,
+    "author": "\u30df\u30a6\u30e9\u30bf\u30c0\u30d2\u30ed"
+  },
+  {
+    "name": "\u9b3c\u6ec5\u306e\u5203",
+    "abbr": "kimetsu",
+    "ongoing": false,
+    "author": "\u543e\u5ce0\u547c\u4e16\u6674"
+  },
+  {
+    "name": "ZIPMAN!!",
+    "abbr": "zipman",
+    "ongoing": false,
+    "author": "\u829d\u7530\u512a\u4f5c"
+  },
+  {
+    "name": "Dr.STONE reboot\uff1a\u767e\u591c",
+    "abbr": "drstone-re",
+    "ongoing": false,
+    "author": "\u539f\u4f5c\uff1a\u7a32\u57a3\u7406\u4e00\u90ce\u30fbBoichi\u3000\u30b9\u30c8\u30fc\u30ea\u30fc\u30fb\u6f2b\u753b\uff1aBoichi"
+  },
+  {
+    "name": "\u30b5\u30e0\u30e9\u30a48 \u516b\u4e38\u4f1d",
+    "abbr": "samurai8",
+    "ongoing": false,
+    "author": "\u5cb8\u672c\u6589\u53f2\u30fb\u5927\u4e45\u4fdd\u5f70"
+  },
+  {
+    "name": "\u30c8\u30fc\u30ad\u30e7\u30fc\u5fcd\u30b9\u30af\u30ef\u30c3\u30c9",
+    "abbr": "tss",
+    "ongoing": false,
+    "author": "\u7530\u4e2d\u52c7\u8f1d\u30fb\u677e\u6d66\u5065\u4eba"
+  },
+  {
+    "name": "\u30d3\u30fc\u30b9\u30c8\u30c1\u30eb\u30c9\u30ec\u30f3",
+    "abbr": "beastchildren",
+    "ongoing": false,
+    "author": "\u5bfa\u5742\u7814\u4eba"
+  },
+  {
+    "name": "\u3075\u305f\u308a\u306e\u592a\u661f",
+    "abbr": "taisei",
+    "ongoing": false,
+    "author": "\u798f\u7530\u5065\u592a\u90ce"
+  },
+  {
+    "name": "\u795e\u7dd2\u3086\u3044\u306f\u9aea\u3092\u7d50\u3044",
+    "abbr": "kamioyui",
+    "ongoing": false,
+    "author": "\u690e\u6a4b \u5bdb"
+  },
+  {
+    "name": "\u6700\u5f8c\u306e\u897f\u904a\u8a18",
+    "abbr": "saiyuuki",
+    "ongoing": false,
+    "author": "\u91ce\u3005\u4e0a\u5927\u4e8c\u90ce"
+  },
+  {
+    "name": "\u706b\u30ce\u4e38\u76f8\u64b2",
+    "abbr": "hinomaru",
+    "ongoing": false,
+    "author": "\u5ddd\u7530"
+  },
+  {
+    "name": "\u98df\u621f\u306e\u30bd\u30fc\u30de",
+    "abbr": "soma",
+    "ongoing": false,
+    "author": "\u9644\u7530\u7950\u6597\u30fb\u4f50\u4f2f \u4fca\u30fb\u68ee\u5d0e\u53cb\u7d00"
+  },
+  {
+    "name": "BORUTO-\u30dc\u30eb\u30c8- -NARUTO NEXT GENERATIONS-",
+    "abbr": "boruto",
+    "ongoing": false,
+    "author": "\u539f\u4f5c\u30fb\u76e3\u4fee \u5cb8\u672c\u6589\u53f2  \u6f2b\u753b \u6c60\u672c\u5e79\u96c4 \u811a\u672c \u5c0f\u592a\u5200\u53f3\u4eac"
+  },
+  {
+    "name": "\u601d\u6625\u671f\u30eb\u30cd\u30b5\u30f3\u30b9\uff01\u30c0\u30d3\u30c7\u541b",
+    "abbr": "david",
+    "ongoing": false,
+    "author": "\u9ed2\u6728\u96c4\u5fc3"
+  },
+  {
+    "name": "\u30b8\u30e2\u30c8\u304c\u30b8\u30e3\u30d1\u30f3",
+    "abbr": "jimoto",
+    "ongoing": false,
+    "author": "\u6797 \u8056\u4e8c"
+  },
+  {
+    "name": "\u7344\u4e01\u30d2\u30b0\u30de",
+    "abbr": "higuma",
+    "ongoing": false,
+    "author": "\u5e06\u4e0a\u590f\u5e0c"
+  },
+  {
+    "name": "ne0;lation",
+    "abbr": "ne0lation",
+    "ongoing": false,
+    "author": "\u539f\u4f5c\uff1a\u5e73\u5c3e\u53cb\u79c0\u3000\u6f2b\u753b\uff1a\u4f9d\u7530\u745e\u7a00"
+  },
+  {
+    "name": "\u30ef\u30fc\u30eb\u30c9\u30c8\u30ea\u30ac\u30fc",
+    "abbr": "world",
+    "ongoing": false,
+    "author": "\u8466\u539f\u5927\u4ecb"
+  },
+  {
+    "name": "THE COMIQ",
+    "abbr": "comiq",
+    "ongoing": false,
+    "author": "\u9ad8\u6a4b\u548c\u5e0c"
+  },
+  {
+    "name": "\u30a2\u30ea\u30b9\u3068\u592a\u967d",
+    "abbr": "alice",
+    "ongoing": false,
+    "author": "\u51f8\u30ce\u9ad8\u79c0"
+  },
+  {
+    "name": "\u7dcf\u5408\u6642\u9593\u4e8b\u696d\u4f1a\u793e \u4ee3\u8868\u53d6\u7de0\u5f79\u793e\u9577\u5c02\u5c5e\u79d8\u66f8 \u7530\u4e2d\u8aa0\u53f8",
+    "abbr": "tanakaseiji",
+    "ongoing": false,
+    "author": "\u5929\u585a\u5553\u793a"
+  },
+  {
+    "name": "\u9280\u9b42",
+    "abbr": "gintama",
+    "ongoing": false,
+    "author": "\u7a7a\u77e5\u82f1\u79cb"
+  },
+  {
+    "name": "\u30ad\u30df\u3092\u4fb5\u7565\u305b\u3088\uff01",
+    "abbr": "shinryaku",
+    "ongoing": false,
+    "author": "\u7a32\u5ca1\u548c\u4f50"
+  },
+  {
+    "name": "\u7d05\u8449\u306e\u68cb\u7bc0",
+    "abbr": "momiji",
+    "ongoing": false,
+    "author": "\u91cc\u5e84\u771f\u82b3"
+  },
+  {
+    "name": "\u30ce\u30a2\u30ba\u30ce\u30fc\u30c4",
+    "abbr": "noahs",
+    "ongoing": false,
+    "author": "\u6c60\u6ca2\u6625\u4eba"
+  },
+  {
+    "name": "\u30b8\u30ac-ZIGA-",
+    "abbr": "ziga",
+    "ongoing": false,
+    "author": "\u539f\u4f5c\uff1a\u4f50\u91ce\u30ed\u30af\u30ed\u30a6\u3000\u6f2b\u753b\uff1a\u80a5\u7530\u91ce\u5065\u592a\u90ce"
+  },
+  {
+    "name": "ROBOT\u00d7LASERBEAM",
+    "abbr": "robolb",
+    "ongoing": false,
+    "author": "\u85e4\u5dfb\u5fe0\u4fca"
+  },
+  {
+    "name": "\u30c8\u30de\u30c8\u30a4\u30d7\u30fc\u306e\u30ea\u30b3\u30d4\u30f3",
+    "abbr": "lycopene",
+    "ongoing": false,
+    "author": "\u5927\u77f3\u6d69\u4e8c"
+  },
+  {
+    "name": "BOZEBEATS",
+    "abbr": "bozebeats",
+    "ongoing": false,
+    "author": "\u5e73\u91ce\u7a1c\u4e8c"
+  },
+  {
+    "name": "\u9752\u6625\u5175\u5668\u30ca\u30f3\u30d0\u30fc\u30ef\u30f3",
+    "abbr": "numberone",
+    "ongoing": false,
+    "author": "\u9577\u8c37\u5ddd\u667a\u5e83"
+  },
+  {
+    "name": "\u6589\u6728\u6960\u96c4\u306e\u03a8\u96e3",
+    "abbr": "saiki",
+    "ongoing": false,
+    "author": "\u9ebb\u751f\u5468\u4e00"
+  },
+  {
+    "name": "\u30b4\u30fc\u30ec\u30e0\u30cf\u30fc\u30c4",
+    "abbr": "golemhearts",
+    "ongoing": false,
+    "author": "\u5927\u9808\u8cc0\u7384"
+  },
+  {
+    "name": "\u30d5\u30eb\u30c9\u30e9\u30a4\u30d6",
+    "abbr": "fulldrive",
+    "ongoing": false,
+    "author": "\u5c0f\u91ce\u7384\u6689"
+  },
+  {
+    "name": "\u30af\u30ed\u30b9\u30a2\u30ab\u30a6\u30f3\u30c8",
+    "abbr": "cross-account",
+    "ongoing": false,
+    "author": "\u4f0a\u9054\u6052\u5927"
+  },
+  {
+    "name": "\u30b7\u30e5\u30fc\u30c0\u30f3\uff01",
+    "abbr": "shudan",
+    "ongoing": false,
+    "author": "\u6a2a\u7530\u5353\u99ac"
+  },
+  {
+    "name": "\u8179\u30da\u30b3\u306e\u30de\u30ea\u30fc",
+    "abbr": "marie",
+    "ongoing": false,
+    "author": "\u7530\u6751\u9686\u5e73"
+  },
+  {
+    "name": "\u30dd\u30ed\u306e\u7559\u5b66\u8a18",
+    "abbr": "poro",
+    "ongoing": false,
+    "author": "\u6a29\u5e73\u3072\u3064\u3058"
+  },
+  {
+    "name": "U19",
+    "abbr": "u19",
+    "ongoing": false,
+    "author": "\u6728\u6751\u52c7\u6cbb"
+  },
+  {
+    "name": "\u30aa\u30ec\u30b4\u30e9\u30c3\u30bd",
+    "abbr": "oregorasso",
+    "ongoing": false,
+    "author": "\u99ac\u4e0a\u9df9\u5c06"
+  },
+  {
+    "name": "\u30c7\u30e2\u30f3\u30ba\u30d7\u30e9\u30f3",
+    "abbr": "demonsplan",
+    "ongoing": false,
+    "author": "\u5ca1\u672c\u559c\u9053"
+  },
+  {
+    "name": "\u6b6a\u306e\u30a2\u30de\u30eb\u30ac\u30e0",
+    "abbr": "ibitsunoamalgam",
+    "ongoing": false,
+    "author": "\u77f3\u5c71 \u8ad2"
+  },
+  {
+    "name": "\u30ec\u30c3\u30c9\u30b9\u30d7\u30e9\u30a4\u30c8",
+    "abbr": "redsprite",
+    "ongoing": false,
+    "author": "\u5c4b\u5b9c\u77e5\u5b8f"
+  },
+  {
+    "name": "\u30e9\u30d6\u30e9\u30c3\u30b7\u30e5\uff01",
+    "abbr": "loverush",
+    "ongoing": false,
+    "author": "\u5c71\u672c\u4eae\u5e73"
+  },
+  {
+    "name": "\u305f\u304f\u3042\u3093\u3068\u30d0\u30c4\u306e\u65e5\u5e38\u95bb\u9b54\u5e33",
+    "abbr": "takuan",
+    "ongoing": false,
+    "author": "\u4e95\u8c37\u8ce2\u592a\u90ce"
+  },
+  {
+    "name": "\u30d0\u30c7\u30a3\u30b9\u30c8\u30e9\u30a4\u30af",
+    "abbr": "buddy-strike",
+    "ongoing": false,
+    "author": "KAITO"
+  },
+  {
+    "name": "\u5de6\u9580\u304f\u3093\u306f\u30b5\u30e2\u30ca\u30fc",
+    "abbr": "summoner",
+    "ongoing": false,
+    "author": "\u6cbc\u99ff"
+  },
+  {
+    "name": "\u3082\u306e\u306e\u6b69",
+    "abbr": "mononofu",
+    "ongoing": false,
+    "author": "\u6c60\u6ca2\u6625\u4eba"
+  },
+  {
+    "name": "\u30d9\u30b9\u30c8\u30d6\u30eb\u30fc",
+    "abbr": "bestblue",
+    "ongoing": false,
+    "author": "\u5e73\u65b9\u660c\u5b8f"
+  },
+  {
+    "name": "\u30c7\u30d3\u30ea\u30fc\u30de\u30f3",
+    "abbr": "devilyman",
+    "ongoing": false,
+    "author": "\u798f\u7530\u5065\u592a\u90ce"
+  },
+  {
+    "name": "\u30ec\u30c7\u30a3\u30fb\u30b8\u30e3\u30b9\u30c6\u30a3\u30b9",
+    "abbr": "lady-justice",
+    "ongoing": false,
+    "author": "\u837b\u91ce\u30b1\u30f3"
+  },
+  {
+    "name": "\u80cc\u3059\u3058\u3092\u30d4\u30f3\uff01\u3068\uff5e\u9e7f\u9ad8\u7af6\u6280\u30c0\u30f3\u30b9\u90e8\u3078\u3088\u3046\u3053\u305d\uff5e",
+    "abbr": "sesuji",
+    "ongoing": false,
+    "author": "\u6a2a\u7530\u5353\u99ac"
+  },
+  {
+    "name": "NARUTO-\u30ca\u30eb\u30c8-\u5916\u4f1d \uff5e\u4e03\u4ee3\u76ee\u706b\u5f71\u3068\u7dcb\u8272\u306e\u82b1\u3064\u6708\uff5e",
+    "abbr": "naruto-gaiden",
+    "ongoing": false,
+    "author": "\u5cb8\u672c\u6589\u53f2"
+  },
+  {
+    "name": "Ultra Battle Satellite",
+    "abbr": "ubs",
+    "ongoing": false,
+    "author": "\u6253\u898b\u4f51\u7950"
+  },
+  {
+    "name": "\u6539\u9020\u4eba\u9593\u30ed\u30ae\u30a4",
+    "abbr": "roggy",
+    "ongoing": false,
+    "author": "\u4e09\u6728 \u6709"
+  },
+  {
+    "name": "\u30ab\u30ac\u30df\u30ac\u30df",
+    "abbr": "kagami",
+    "ongoing": false,
+    "author": "\u5ca9\u4ee3\u4fca\u660e"
+  },
+  {
+    "name": "\u5b66\u7cfe\u6cd5\u5ef7",
+    "abbr": "gakkyu",
+    "ongoing": false,
+    "author": "\u539f\u4f5c\uff1a\u698e \u4f38\u6643\u3000\u6f2b\u753b\uff1a\u5c0f\u7551 \u5065"
+  },
+  {
+    "name": "E-ROBOT",
+    "abbr": "erobot",
+    "ongoing": false,
+    "author": "\u5c71\u672c\u4eae\u5e73"
+  },
+  {
+    "name": "\u5353\u4e0a\u306e\u30a2\u30b2\u30cf",
+    "abbr": "ageha",
+    "ongoing": false,
+    "author": "\u53e4\u5c4b \u6a39"
+  },
+  {
+    "name": "Sporting Salt",
+    "abbr": "salt",
+    "ongoing": false,
+    "author": "\u4e45\u4fdd\u7530\u3086\u3046\u3068"
+  },
+  {
+    "name": "\u30cf\u30a4\u30d5\u30a1\u30a4\u30af\u30e9\u30b9\u30bf",
+    "abbr": "hifi",
+    "ongoing": false,
+    "author": "\u5f8c\u85e4\u9038\u5e73"
+  },
+  {
+    "name": "\u30b8\u30e5\u30a6\u30c9\u30a6\u30ba",
+    "abbr": "judos",
+    "ongoing": false,
+    "author": "\u8fd1\u85e4\u4fe1\u8f14"
+  },
+  {
+    "name": "\u30e8\u30a2\u30b1\u30e2\u30ce",
+    "abbr": "yoakemono",
+    "ongoing": false,
+    "author": "\u829d\u7530\u512a\u4f5c"
+  },
+  {
+    "name": "\u4e09\u30c4\u9996\u30b3\u30f3\u30c9\u30eb",
+    "abbr": "condor",
+    "ongoing": false,
+    "author": "\u77f3\u5c71 \u8ad2"
+  },
+  {
+    "name": "TOKYO WONDER BOYS",
+    "abbr": "twb",
+    "ongoing": false,
+    "author": "\u4e0b\u5c71\u5065\u4eba\u00d7\u4f0a\u9054\u6052\u5927"
+  },
+  {
+    "name": "\u30b9\u30c6\u30eb\u30b9\u4ea4\u5883\u66f2",
+    "abbr": "stealth",
+    "ongoing": false,
+    "author": "\u6210\u7530\u826f\u609f\u30fb\u5929\u91ce\u6d0b\u4e00"
+  },
+  {
+    "name": "i\u30fb\u30b7\u30e7\u30a6\u30b8\u30e7",
+    "abbr": "ishojo",
+    "ongoing": false,
+    "author": "\u9ad8\u5c71\u3068\u3057\u306e\u308a"
+  },
+  {
+    "name": "ILLEGAL RARE",
+    "abbr": "illegal",
+    "ongoing": false,
+    "author": "\u690e\u6a4b \u5bdb"
+  },
+  {
+    "name": "\u30a2\u30a4\u30a2\u30f3\u30ca\u30a4\u30c8",
+    "abbr": "ironknight",
+    "ongoing": false,
+    "author": "\u5c4b\u5b9c\u77e5\u5b8f"
+  },
+  {
+    "name": "\u78ef\u90e8\u78ef\u5175\u885b\u7269\u8a9e\uff5e\u6d6e\u4e16\u306f\u3064\u3089\u3044\u3088\uff5e",
+    "abbr": "isobee",
+    "ongoing": false,
+    "author": "\u4ef2\u9593\u308a\u3087\u3046"
+  },
+  {
+    "name": "\u604b\u306e\u30ad\u30e5\u30fc\u30d4\u30c3\u30c9 \u713c\u91ce\u539f\u5875",
+    "abbr": "yakenohara",
+    "ongoing": false,
+    "author": "\u9577\u8c37\u5ddd\u667a\u5e83"
+  },
+  {
+    "name": "HACHI-\u6771\u4eac23\u5bae-",
+    "abbr": "hachi",
+    "ongoing": false,
+    "author": "\u897f \u7fa9\u4e4b"
+  },
+  {
+    "name": "\u3072\u3081\u30c9\u30eb!!",
+    "abbr": "himedol",
+    "ongoing": false,
+    "author": "\u4eca\u65e5\u548c\u8001"
+  },
+  {
+    "name": "\u30af\u30ed\u30af\u30ed\u30af",
+    "abbr": "kurokuro",
+    "ongoing": false,
+    "author": "\u4e2d\u6751\u5145\u5fd7"
+  },
+  {
+    "name": "\u9280\u6cb3\u30d1\u30c8\u30ed\u30fc\u30eb \u30b8\u30e3\u30b3",
+    "abbr": "jaco",
+    "ongoing": false,
+    "author": "\u9ce5\u5c71 \u660e"
+  },
+  {
+    "name": "SOUL CATCHER\uff08S\uff09",
+    "abbr": "soul",
+    "ongoing": false,
+    "author": "\u795e\u6d77\u82f1\u96c4"
+  },
+  {
+    "name": "\u6697\u6bba\u6559\u5ba4",
+    "abbr": "ansatsu",
+    "ongoing": false,
+    "author": "\u677e\u4e95\u512a\u5f81"
+  },
+  {
+    "name": "\u30cb\u30bb\u30b3\u30a4",
+    "abbr": "nisekoi",
+    "ongoing": false,
+    "author": "\u53e4\u5473\u76f4\u5fd7"
+  },
+  {
+    "name": "\u3079\u308b\u305c\u30d0\u30d6",
+    "abbr": "beelze",
+    "ongoing": false,
+    "author": "\u7530\u6751\u9686\u5e73"
+  },
+  {
+    "name": "\u30c8\u30ea\u30b3",
+    "abbr": "toriko",
+    "ongoing": false,
+    "author": "\u5cf6\u888b\u5149\u5e74"
+  },
+  {
+    "name": "\u3053\u3061\u3089\u845b\u98fe\u533a\u4e80\u6709\u516c\u5712\u524d\u6d3e\u51fa\u6240",
+    "abbr": "kochi",
+    "ongoing": false,
+    "author": "\u79cb\u672c \u6cbb"
+  },
+  {
+    "name": "\u9ed2\u5b50\u306e\u30d0\u30b9\u30b1",
+    "abbr": "kuroko",
+    "ongoing": false,
+    "author": "\u85e4\u5dfb\u5fe0\u4fca"
+  },
+  {
+    "name": "BLEACH",
+    "abbr": "bleach",
+    "ongoing": false,
+    "author": "\u4e45\u4fdd\u5e2f\u4eba"
+  },
+  {
+    "name": "NARUTO-\u30ca\u30eb\u30c8-",
+    "abbr": "naruto",
+    "ongoing": false,
+    "author": "\u5cb8\u672c\u6589\u53f2"
+  }
+]
