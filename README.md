@@ -3,11 +3,6 @@ Browse the covers of Shonen Jump manga
 
 # Getting Started
 ## Installation
-If using pip:
-```
-pip install -r requirements.txt
-```
-
 If using Pipenv:
 ```
 pipenv install
